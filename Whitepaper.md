@@ -102,8 +102,8 @@ Table of Contents
       * [Frontend (NOTE:  Similar apps: <a href="https://github.com/worknation/work.nation">https://github.com/worknation/work.nation</a> )](#frontend-note--similar-apps-httpsgithubcomworknationworknation-)
    * [14. What are the social presences?](#14-what-are-the-social-presences)
    * [15. Do you have some mockups of user experience?](#15-do-you-have-some-mockups-of-user-experience)
-   * [16. What will be the model of initial coin sale?](#16-what-will-be-the-model-of-initial-coin-sale)
-   * [17. How will the health tokens be used?](#17-how-will-the-health-coins-be-used)
+   * [16. What will be the model of initial token sale?](#16-what-will-be-the-model-of-initial-token-sale)
+   * [17. How will the health tokens be used?](#17-how-will-the-health-tokens-be-used)
 
 
 
@@ -699,9 +699,9 @@ React/angualrjs
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_6.png)
 
-# 16. What will be the model of initial coin sale?
+# 16. What will be the model of initial token sale?
 
-During the initial coin sale 200,000,000 healthcoins will be sold.
+During the initial token sale 200,000,000 healthtokens will be sold.
 
 Scenario1: Price of HCN = MAX (1,  amount raised / $10,000,000)
 
@@ -795,7 +795,7 @@ Pharmacies have to pay 1 healthbit to the health chain foundation to bid on each
 
 Health care researchers decide their own price for their research projects. 90% of the price goes to the patient and 10% goes to the health chain foundation.
 
-The healthchain foundation uses the healthbits earned from pharmacies health coins earned from patients and health care researchers to fund software developers developing the health chain protocol, pay for storage on the file coin network etc .
+The healthchain foundation uses the healthbits earned from pharmacies health tokens earned from patients and health care researchers to fund software developers developing the health chain protocol, pay for storage on the file coin network etc .
 
 To bootstrap the network these are the bonus pools:
 
