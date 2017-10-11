@@ -1,6 +1,6 @@
 ## ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_0.png) 
 
-![image alt text](image_1.png)
+![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_1.png)
 
 Health chain
 
@@ -82,7 +82,7 @@ Now that we have the technology we need, we face a different problem:
 
 ### **The g****atekeepers of today’s data have no incentive to innovate.**
 
-![image alt text](image_3.png)
+![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_3.png)
 
 How they benefit from fragmented data:
 
@@ -104,7 +104,7 @@ Drug manufacturers
 
 All of this leads to increased healthcare costs for the consumer:
 
-![image alt text](image_4.png)
+![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_4.png)
 
 # How will decentralization help?
 
@@ -434,7 +434,7 @@ In 2012, Vikas co-founded Savant Care with Dr. Savant and Dr. Parikh. In his dua
 
 # Why HealthChain is the best blockchain solution for healthcare
 
-![image alt text](image_5.png)
+![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_5.png)
 
 # 8. What are the release phases?
 
