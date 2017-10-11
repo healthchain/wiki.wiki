@@ -39,7 +39,6 @@ Table of Contents
       * [Isolation](#isolation)
       * [Increased administrative costs](#increased-administrative-costs)
    * [Why the problem exists](#why-the-problem-exists)
-         * [<strong>The g****atekeepers of today’s data have no incentive to innovate.</strong>](#the-gatekeepers-of-todays-data-have-no-incentive-to-innovate)
    * [How will decentralization help?](#how-will-decentralization-help)
       * [Give health data custody to patients](#give-health-data-custody-to-patients)
       * [Create new efficiencies](#create-new-efficiencies)
@@ -156,7 +155,7 @@ The innovations presented in the Bitcoin paper (NOTE:  https://bitcoin.org/bitco
 
 Now that we have the technology we need, we face a different problem:
 
-### **The g****atekeepers of today’s data have no incentive to innovate.**
+### The gatekeepers of today’s data have no incentive to innovate.
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_3.png)
 
