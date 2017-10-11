@@ -103,7 +103,7 @@ Table of Contents
    * [14. What are the social presences?](#14-what-are-the-social-presences)
    * [15. Do you have some mockups of user experience?](#15-do-you-have-some-mockups-of-user-experience)
    * [16. What will be the model of initial coin sale?](#16-what-will-be-the-model-of-initial-coin-sale)
-   * [17. How will the health coins be used?](#17-how-will-the-health-coins-be-used)
+   * [17. How will the health tokens be used?](#17-how-will-the-health-coins-be-used)
 
 
 
