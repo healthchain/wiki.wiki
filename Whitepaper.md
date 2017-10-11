@@ -68,7 +68,7 @@ This "information problem" leads to another problem:
 
 Administrative costs are skyrocketing as a percentage of total healthcare costs.
 
-![image alt text](image_2.png)
+![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_2.png)
 
 # Why the problem exists
 
@@ -622,7 +622,7 @@ React/angualrjs
 
 # 15. Do you have some mockups of user experience?
 
-![image alt text](image_6.png)
+![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_6.png)
 
 # 16. What will be the model of initial coin sale?
 
