@@ -1,10 +1,4 @@
-## ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_0.png) 
-
-![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_1.png)
-
-Health chain
-
-Fixing healthcare with blockchain technology
+# Fixing healthcare with blockchain technology
 
 For comments, email: vsavant@stanford.edu
 
