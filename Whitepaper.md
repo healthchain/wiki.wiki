@@ -697,11 +697,11 @@ React/angualrjs
 
 # 15. Do you have some mockups of user experience?
 
-![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_3.png)
+![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_3.jpg)
 
-![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_4.png)
+![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_4.jpg)
 
-![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_5.png)
+![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_5.jpg)
 
 
 # 16. What will be the model of initial token sale?
