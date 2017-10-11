@@ -14,7 +14,7 @@ Stanford, CA 94305
 
 # Introduction
 
-**40% of healthcare costs are unnecessary.** They are caused by wasteful management of patient data, and perpetuated by industries that now benefit from this wastefulness.  (NOTE:  10 admin for every 1 doctor. Ref: https://hbr.org/2013/09/the-downside-of-health-care-job-growth )
+**A large portion of healthcare costs are unnecessary.** They are caused by wasteful management of patient data, and perpetuated by industries that now benefit from this wastefulness.  (NOTE:  10 admin for every 1 doctor. Ref: https://hbr.org/2013/09/the-downside-of-health-care-job-growth )
 
 Healthchain was born of two professionals from Stanford: a psychiatrist and a securities performance algorithm software engineer. We realized two important things:
 
@@ -783,11 +783,9 @@ So for the first 10 million USD raised the number of HCN sold is
 
  
 
-# 17. How will the health coins be used?
+# 17. How will the health tokens be used?
 
-Every person will need to pay 1 health coin to the health chain foundation to access their data on the health chain for lifetime.
-
-Medical service providers (Hospitals, private clinics, Labs) can read/write data onto the health chain for free.
+Medical service providers (Hospitals, private clinics, Labs) and patients can read/write data onto the health chain for free.
 
 Why?
 
@@ -797,5 +795,18 @@ Pharmacies have to pay 1 healthbit to the health chain foundation to bid on each
 
 Health care researchers decide their own price for their research projects. 90% of the price goes to the patient and 10% goes to the health chain foundation.
 
-The healthchain foundation uses the healthbits earned from pharmacies health coins earned from patients and health care researchers to fund software developers developing the health chain protocol, pay for storage on the file coin network etc ..
+The healthchain foundation uses the healthbits earned from pharmacies health coins earned from patients and health care researchers to fund software developers developing the health chain protocol, pay for storage on the file coin network etc .
 
+To bootstrap the network these are the bonus pools:
+
+The patient bonus pool of 100 million tokens:
+1. Every patient who joins the health chain network and books an valid appointment using the health chain network gets 10 health tokens.
+
+MSP bonus pool of 100 million tokens:
+1. Every time a clinician is onboarded they get 100 tokens 
+
+Pharmacy bonus pool of 100 million tokens:
+1. Every time a prescription is filled they get 1 token.
+
+Every time the bonus pool halves the reward halves.
+Every referral from an HC user who joins the network the HC user get 25% of the tokens earned by his referral.
