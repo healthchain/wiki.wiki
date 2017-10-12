@@ -96,40 +96,108 @@ Tokenization enables the following:
 * **Fair and transparent accounting** - An accounting system that reflects each person's contribution is essential for inspiring participation in the Healthchain community.
 * **Value exchange in the market** - Healthchain creates a market with patients in control of their data on the supply side and researchers who want access to the data on the demand side. 
 * **Reinforcement of health-positive behavior** - Tokens allow Healthchain to autonomously reward desired behaviors in order to mitigate prescription non-compliance and lifestyle diseases, each of which is responsible for a significant portion of healthcare costs. 
+* **Autonomous governance** - Tokens not sold are held by the Healthchain Foundation, which allows token holders to submit and vote on smart-contract proposals for fund allocation.
 
-## 5. The HealthChain network
+### Token functions
 
-The access privileges and costs to the various users of the HealthChain network will be as follows:
+- Serve as principal unit of currency within the Healthchain ecosystem
+- Incentivize early adopters and entrenched market participants
+- Reward patients for positive lifestyle behavior and prescription compliance
+- Enable pharmacies to bid to fill patient prescriptions
+- Enable researchers to pay patients to share data anonymously
+- Enable users to submit proposals to Healthchain Foundation to determine allocation of funds
+- Enable users to vote on proposals to the Healthchain Foundation
 
-**Patients:**
+## 5. The Healthchain network
 
-* Receive tokens when they download the HealthChain app
+### Use cases and benefits
 
-* Can write their wearable data on to the health chain for free
+**Patients**
 
-* Get free access to all of their health data on the health chain
+Uses (what they can do): 
 
+* Upload, access, and share all health data for free
+* Control permissions for their health data
+* Share data easily with any medical service provider
+* Keep data private and secure
+* Write wearable data to Healthchain
 * Receive paid offers from researchers to access de-identified health data 
+* Search network of medical service providers to find doctors on Healthchain
+* Book appointments with medical service providers at a discount
 
-**Medical service providers (e.g., hospitals, clinics, labs):**
+Benefits (why it helps):
 
-* Receive tokens when they write data on healthchain
+* Avoid repeated diagnostic tests
+* Reduce medication costs
+* Earn passive income
+* Earn active income
+* Avoid data mining and advertising based on health data
 
-* Can read/write data onto healthchain for free
+**Medical service providers**
 
-**Pharmacies:**
+Uses:
 
-* Bid on each prescription for free
+* Join Healthchain network to be discovered by patients
+* Use Healthchain’s state-of-the-art EMR with rapid calendaring and artificial intelligence
+* Access total patient health history
+* Graph patient history to improve treatment plans
+* Send prescriptions to Healthchain
 
-* Pay 1 HealthBit (0.01 HealthTokens) to health chain foundation for each accepted bid
+Benefits: 
 
-**Researchers:**
+* Acquisition of new patients
+* Reduced burden of database management
+* Reduced administrative costs
+* Reduced software costs
+* Improved patient outcomes
+* Reduced liability
 
-* Choose their own price for their research project, and pay:
+**Pharmacies**
 
-* 90% of this price to participating patients
+Uses: 
 
-* 10% to the health chain foundation
+* Search nearby prescriptions
+* Bid on prescriptions for free
+* Pay 1 HealthBit (0.01 Health tokens) to Healthchain Foundation for each accepted bid
+
+Benefits:
+
+* Increased profit margins
+* Reduced PBM overhead
+* Acquisition of new customers
+
+**Researchers**
+
+Uses: 
+
+* Specify a budget for each study
+* Pay 90% of budget to participating patients
+* Pay 10% to the Healthchain Foundation
+* Quickly find qualifying patients
+* Obtain complete patient health data from one source
+
+Benefits:
+
+* Streamlined data collection process
+* Reduced wait times
+* Accurate budgeting
+
+**Insurance companies**
+
+Uses:
+
+* Offer lower premiums to patients directly
+
+Benefits:
+
+* Reduced payouts due to repeated diagnostic tests
+* Reduced payouts due to high medication costs and PBM overhead
+* Reduced payouts due to medical service provider administrative costs
+* Reduced payouts due to lifestyle disease
+* Reduced payouts due to prescription non-compliance
+* Reduced payouts due to ineffective treatment caused by lack of access to health data
+* Reduced payouts due to insurance fraud
+* Reduced payouts due to malpractice
 
 Because the value is in the network, we want "health ecosystem participants," i.e., patients and medical service providers to join the network as easily as possible. The larger their number, the greater the value of the network. A large network entices market participants to adopt healthchain as industry protocol. (NOTE: Note: We will not allow advertisements of any kind on the network. We want health decisions to be based only on the efficacy of a treatment and its appropriateness for each patient, not on an entity’s ability to buy advertisements.)
 
