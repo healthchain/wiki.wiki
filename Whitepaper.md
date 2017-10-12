@@ -1,6 +1,6 @@
 ### A next generation health care network
 
-**A large portion of healthcare costs are unnecessary.** They are caused by the wasteful management of patient data and perpetuated by industries that now benefit from this wastefulness. For e.g. in the US there is 10 admin for every 1 doctor.  [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
+A large portion of healthcare costs are unnecessary. They are caused by the wasteful management of patient data and perpetuated by industries that now benefit from this wastefulness. For e.g. in the US there is 10 admin for every 1 doctor.  [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
 Health chain was born of two professionals from Stanford: a psychiatrist and a software engineer. We realized two important things:
 
