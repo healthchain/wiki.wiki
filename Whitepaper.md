@@ -1,4 +1,4 @@
-### <img src="https://www.healthchain.global/foundation/icon.png" width="50"> A next-generation healthcare network
+### <img src="https://www.healthchain.global/foundation/icon.png" width="10"> A next-generation healthcare network
 
 A large portion of healthcare costs are unnecessary. They are caused by the wasteful management of patient data and perpetuated by industries that now benefit from this wastefulness. For e.g. in the US there is 10 admin for every 1 doctor.  [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
