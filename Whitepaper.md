@@ -1,4 +1,4 @@
-# A next generation health care network
+### A next generation health care network
 
 **A large portion of healthcare costs are unnecessary.** They are caused by the wasteful management of patient data and perpetuated by industries that now benefit from this wastefulness. For e.g. in the US there is 10 admin for every 1 doctor.  [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
@@ -13,8 +13,7 @@ Imagine a world where your health data lives on your cell phone. You will share 
 This is the potential future.
 
 
-Table of Contents
-=================
+### Table of Contents
 
    * [Introduction](#introduction)
    * [The Problem](#the-problem)
@@ -93,23 +92,23 @@ Table of Contents
 
 
 
-# The Problem
+## The Problem
 
 Healthcare has a multifaceted **information problem**:
 
-## Custody
+### Custody
 
 Health data primarily concerns patients, and patients do not have custody of their own data. When patients change medical service providers, they cannot easily share their old data with their new doctors. This introduces new costs to all parties, as it requires patients to pay for new tests, doctors to perform them, administrators to record them, and insurance companies to cover all of the above.
 
-## Fragmentation
+### Fragmentation
 
 No single point of contact exists for all of a patient’s health data. My own health data is currently spread across 6 different service providers. In the last five years, I have repeated the same lab tests at multiple institutions since data was not shareable without friction.
 
-## Duplication
+### Duplication
 
 Every medical service provider and insurance company maintains its own database.  Much of this data is duplicated, giving rise to an entire industry: claim filing.
 
-## Centralization
+### Centralization
 
 Maintaining databases is difficult. To reduce costs, service providers and patients alike are incentivized toward centralization.
 
@@ -119,19 +118,19 @@ Maintaining databases is difficult. To reduce costs, service providers and patie
 
 These supply-side and demand-side centralization forces result in the unnatural growth of medical organizations, making healthcare more corporate and less personal.
 
-## Isolation
+### Isolation
 
 Health care data is isolated by the boundaries of the organization in which it is stored. Thus, researchers only have access to partial data for each patient.
 
 This "information problem" leads to another problem: 
 
-## Increased administrative costs 
+### Increased administrative costs 
 
 Administrative costs are skyrocketing as a percentage of total healthcare costs.
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_2.png)
 
-# Why the problem exists
+## Why the problem exists
 
 These problems did not develop due to malice or bad actors in the system.
 
