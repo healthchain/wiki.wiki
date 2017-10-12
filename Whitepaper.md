@@ -112,9 +112,7 @@ Tokenization enables the following:
 
 ### Use cases and benefits
 
-**Patients**
-
-Uses (what they can do): 
+**Patients -- Uses**
 
 * Upload, access, and share all health data for free
 * Control permissions for their health data
@@ -125,7 +123,7 @@ Uses (what they can do):
 * Search network of medical service providers to find doctors on Healthchain
 * Book appointments with medical service providers at a discount
 
-Benefits (why it helps):
+**Patients -- Benefits**
 
 * Avoid repeated diagnostic tests
 * Reduce medication costs
@@ -133,9 +131,7 @@ Benefits (why it helps):
 * Earn active income
 * Avoid data mining and advertising based on health data
 
-**Medical service providers**
-
-Uses:
+**Medical service providers -- Uses**
 
 * Join Healthchain network to be discovered by patients
 * Use Healthchain’s state-of-the-art EMR with rapid calendaring and artificial intelligence
@@ -143,7 +139,7 @@ Uses:
 * Graph patient history to improve treatment plans
 * Send prescriptions to Healthchain
 
-Benefits: 
+**Medical service providers -- Benefits** 
 
 * Acquisition of new patients
 * Reduced burden of database management
@@ -152,23 +148,19 @@ Benefits:
 * Improved patient outcomes
 * Reduced liability
 
-**Pharmacies**
-
-Uses: 
+**Pharmacies -- Uses**
 
 * Search nearby prescriptions
 * Bid on prescriptions for free
 * Pay 1 HealthBit (0.01 Health tokens) to Healthchain Foundation for each accepted bid
 
-Benefits:
+**Pharmacies -- Benefits**
 
 * Increased profit margins
 * Reduced PBM overhead
 * Acquisition of new customers
 
-**Researchers**
-
-Uses: 
+**Researchers -- Uses**
 
 * Specify a budget for each study
 * Pay 90% of budget to participating patients
@@ -176,19 +168,17 @@ Uses:
 * Quickly find qualifying patients
 * Obtain complete patient health data from one source
 
-Benefits:
+**Researchers -- Benefits**
 
 * Streamlined data collection process
 * Reduced wait times
 * Accurate budgeting
 
-**Insurance companies**
-
-Uses:
+**Insurance companies -- Uses**
 
 * Offer lower premiums to patients directly
 
-Benefits:
+**Insurance companies -- Benefits**
 
 * Reduced payouts due to repeated diagnostic tests
 * Reduced payouts due to high medication costs and PBM overhead
