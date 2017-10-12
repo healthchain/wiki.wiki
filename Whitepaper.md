@@ -55,9 +55,11 @@ Every medical service provider and insurance company maintains its own database.
 
 Maintaining databases is difficult. To reduce costs, service providers and patients alike are incentivized toward centralization.
 
-**On the supply side: **A new medical school graduate wants to run her own practice, but she has no experience maintaining complex health databases, so she joins a large hospital.
+#### On the supply side
+A new medical school graduate wants to run her own practice, but she has no experience maintaining complex health databases, so she joins a large hospital.
 
-**On the demand side:** You already see a doctor at Stanford Hospital for your knee, but you want to see a new doctor for your back. Because Stanford’s central EPIC healthcare database already contains your data, you decide to find a new doctor at Stanford.
+#### On the demand side
+You already see a doctor at Stanford Hospital for your knee, but you want to see a new doctor for your back. Because Stanford’s central EPIC healthcare database already contains your data, you decide to find a new doctor at Stanford.
 
 These supply-side and demand-side centralization forces result in the unnatural growth of medical organizations, making healthcare more corporate and less personal.
 
