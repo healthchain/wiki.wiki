@@ -14,9 +14,9 @@ Stanford, CA 94305
 
 # Introduction
 
-**A large portion of healthcare costs are unnecessary.** They are caused by wasteful management of patient data, and perpetuated by industries that now benefit from this wastefulness.  (NOTE:  10 admin for every 1 doctor. Ref: https://hbr.org/2013/09/the-downside-of-health-care-job-growth )
+**A large portion of healthcare costs are unnecessary.** They are caused by the wasteful management of patient data and perpetuated by industries that now benefit from this wastefulness. For e.g. in the US there is 10 admin for every 1 doctor.  [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
-Healthchain was born of two professionals from Stanford: a psychiatrist and a securities performance algorithm software engineer. We realized two important things:
+Health chain was born of two professionals from Stanford: a psychiatrist and a software engineer. We realized two important things:
 
 1. Most of the unnecessary costs of healthcare are systemic, even within esteemed institutions like Stanford.
 
@@ -541,25 +541,17 @@ When I can find 1000 patients with matching criteria for my study on "melatonin 
 
 # 11. Will the token sale be open to US investors?
 
-## If services are launched before token sale
+We have to answer 2 key questions:
+1. Is this a utility token
+2. Do we have protections in place for AML.
 
-If the health coin token is working before the launch of the network then yes. Since it seems a working services it will not be considered a security.
+Health token is like api keys to access the health chain network. The pharmacists need it to fill prescriptions and the researchers need it to buy data.
 
-TODO: Need reference
+Also, the software is working before the launch of the network.
 
-## If services are not launched before token sale
+Before buying the tokens we ask for the identity of the person contributing.
 
-No (NOTE:  Ref: https://pillarproject.io/faq/ ), residents of the United States can't participate in the tokens distribution because of the US laws. You can participate in the token distribution if you are neither a U.S. citizen or permanent resident of the United States, nor have a primary residence or domicile in the United States, including Puerto Rico, the U.S. Virgin Islands, and any other territories of the United States.
-
-Why?
-
-There are two problems:
-
-First, the SEC could see our tokens as a security. While there have been many ICOs and many people have said that a system/utility token should not be considered a security, there is still a chance that the SEC could rule otherwise. In the US, it's not legal to solicit the public to an unregistered offering.
-
-Second, Congress is considering adding "electronic money" to the current Anti-Money-Laundering laws. If that happens, every American who moves money into or out of the US will have to declare it. This would be a huge setback for cryptocurrencies. As long as that law has not been signed, it's not in effect. Could it be applied retroactively? It's difficult to imagine. So if the law is signed, it would most likely have implications for future transactions above $10,000.
-
-Each person should consult his/her own legal advisor. We are doing our part in not soliciting Americans. Ultimately, we can't stop them from buying.
+Each person should consult his/her own legal advisor. 
 
 # 12. How will the tokens be marketed?
 
@@ -671,7 +663,7 @@ React/angualrjs
 
 # 16. What will be the model of initial token sale?
 
-A proposal was made to the foundation to sell 120 million tokens. Price per token  = CEILING(A2/8)*0.25. This proposal passed.
+A proposal was made to the foundation to sell 120 million tokens. Price per token  = CEILING(HLT sold in M/8)*0.25. This proposal passed.
 ![image alt text](
 https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=1272308993&format=image)
 
@@ -704,3 +696,11 @@ Pharmacy bonus pool of 100 million tokens:
 
 Every time the bonus pool halves the reward halves.
 Every referral from an HC user who joins the network the HC user get 25% of the tokens earned by his referral.
+
+# 18. Notes, References and Further Reading
+
+## Notes
+
+## References
+
+## Further reading
