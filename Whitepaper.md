@@ -2,7 +2,7 @@
 
 A large portion of healthcare costs are unnecessary. They are caused by the wasteful management of patient data and perpetuated by industries that now benefit from this wastefulness. For e.g. in the US there is 10 admin for every 1 doctor.  [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
-Health chain was born of two professionals from Stanford: a psychiatrist and a software engineer. We realized two important things:
+Healthchain was born of two professionals from Stanford: a psychiatrist and a software engineer. We realized two important things:
 
 1. Most of the unnecessary costs of healthcare are systemic, even within esteemed institutions like Stanford.
 
@@ -37,163 +37,63 @@ This is the potential future.
 
 ## 1. The Problem
 
-Healthcare has a multifaceted **information problem**:
+Healthcare has a multifaceted information problem:
 
-### Custody
-
-Health data primarily concerns patients, and patients do not have custody of their own data. When patients change medical service providers, they cannot easily share their old data with their new doctors. This introduces new costs to all parties, as it requires patients to pay for new tests, doctors to perform them, administrators to record them, and insurance companies to cover all of the above.
-
-### Fragmentation
-
-No single point of contact exists for all of a patient’s health data. My own health data is currently spread across 6 different service providers. In the last five years, I have repeated the same lab tests at multiple institutions since data was not shareable without friction.
-
-### Duplication
-
-Every medical service provider and insurance company maintains its own database.  Much of this data is duplicated, giving rise to an entire industry: claim filing.
-
-### Centralization
-
-Maintaining databases is difficult. To reduce costs, service providers and patients alike are incentivized toward centralization.
-
-#### On the supply side
-A new medical school graduate wants to run her own practice, but she has no experience maintaining complex health databases, so she joins a large hospital.
-
-#### On the demand side
-You already see a doctor at Stanford Hospital for your knee, but you want to see a new doctor for your back. Because Stanford’s central EPIC healthcare database already contains your data, you decide to find a new doctor at Stanford.
-
+* **Custody** - Health data primarily concerns patients, and patients do not have custody of their own data. Patients cannot easily share their data with new medical service providers or seek a second opinion from a doctor from a different hospital. This introduces new costs to all parties, as it requires patients to pay for new tests, doctors to perform them, administrators to record them, and insurance companies to cover all of the preceding.
+* **Fragmentation** - No single point of contact exists for all of a patient’s health data. 
+* **Duplication** - Every medical service provider and insurance company maintains its own database.  Much of this data is duplicated, giving rise to an entire industry: claim filing.
+* **Centralization** - Maintaining databases is difficult. To reduce costs, service providers and patients alike are incentivized toward centralization.
+-**Medical service providers** (supply side) - A new medical school graduate wants to run her own practice, but she has no experience maintaining complex health databases, so she joins a large hospital.
+-**Patients** (demand side) - You already see a doctor at Stanford Hospital for your knee, but you want to see a new doctor for your back. For no reason other than that Stanford’s central EPIC healthcare database already holds your data, you decide to find a new doctor at Stanford.
 These supply-side and demand-side centralization forces result in the unnatural growth of medical organizations, making healthcare more corporate and less personal.
-
-### Isolation
-
-Health care data is isolated by the boundaries of the organization in which it is stored. Thus, researchers only have access to partial data for each patient.
+* **Isolation** - Health care data is isolated by the boundaries of the organization in which it is stored. Thus, researchers only have access to partial data for each patient.
 
 This "information problem" leads to another problem: 
 
-### Increased administrative costs 
+**Increased administrative costs**
 
 Administrative costs are skyrocketing as a percentage of total healthcare costs.
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_2.png)
 
-## 2. Why the problem exists
+These problems developed because we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper (NOTE:  https://bitcoin.org/bitcoin.pdf ) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
 
-These problems did not develop due to malice or bad actors in the system.
-
-They developed because **we did not have the technology to maintain an immutable database without a central organization.**
-
-The innovations presented in the Bitcoin paper (NOTE:  https://bitcoin.org/bitcoin.pdf ) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
-
-Now that we have the technology we need, we face a different problem:
-
-### The gatekeepers of today’s data have no incentive to innovate.
+Now that we have the technology we need, we face a different problem: **The gatekeepers of today’s data have no incentive to innovate.** For example, pharmacy benefit managers (PBMs) profit from the fragmentation of data by negotiating between insurance companies, pharmacies, and drug manufacturers:
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_3.png)
 
-How they benefit from fragmented data:
-
-Hopsitals
-
-Private practices
-
-Labs
-
-Pharmacies
-
-Insurance companies
-
-Pharmacy benefit managers (PBMs)
-
-Surescripts
-
-Drug manufacturers
-
-All of this leads to increased healthcare costs for the consumer:
+"Middlemen" like PBMs, as well as the administrative overhead required to maintain fragmented data, result in increased healthcare costs for the consumer.
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_4.png)
 
-## 3. How will decentralization help?
+### 3. Why decentralization is the solution
 
-A decentralized health network (NOTE:  For an  centralized alternative see ELGA in Austria [<sup>[2]</sup>](https://www.bmgf.gv.at/cms/home/attachments/1/7/2/CH1538/CMS1458292318057/1511_elga_the_electronic_health_record_in_austria.pdf ) will allow us to accomplish the following:
+A decentralized health network (NOTE:  For an  centralized alternative see ELGA in Austria [<sup>[2]</sup>](https://www.bmgf.gv.at/cms/home/attachments/1/7/2/CH1538/CMS1458292318057/1511_elga_the_electronic_health_record_in_austria.pdf) will allow us to accomplish the following:
 
-### Give health data custody to patients
+* **Give health data custody to patients** -  Patient custody allows the sharing of health data across organizational boundaries, dramatically increasing transparency and efficiency while maintaining privacy. It also gives patients a unified picture of their health data, the opportunity to earn money from the value of their health data, and reduced medication costs through pharmacy bidding.
+* **Reduce the cost of health insurance** - With all health data stored on a decentralized, tamper-proof database, patients can easily give insurance companies access to their health data and allow them to compete for their choice of insurance policy. This enables lead to peer-to-peer insurance exchanges, where individuals can bid to insure one another.
+* **Lift the burden of database management from doctors** - A new graduate does not need to run a central EHR system. Since the data is now decentralized, she can see the complete medical data of each patient. 
+* **Make healthcare more personal and less corporate** - Without the burden of database management, new doctors can run a more personal private clinic with less administration.
+* **Reduce cost of medications** - Once your prescription is on Healthchain, pharmacies compete to offer you the best price for your medications, which are then shipped to your door. Lack of patient custody is the only obstacle to this reality.
+* **Prevent insurance fraud** - When health data is stored in a blockchain database, a clinic is able to bill two patients from two different insurance companies seeing the same provider at the same time.
+* **Enable better, faster research** - A researcher from Stanford can pay health tokens to every cancer patient who makes available their medical records for a new study. The patients interested can simply add the public key of Stanford University, and their medical data immediately becomes available to the researcher.
+* **Enable better diagnosis** - With Healthchain, patients can seek a second opinion by adding the public key of another doctor to their health records.
+* **Improve treatment accuracy** - By keeping all patient data in the same place, doctors have access to graphs and long-term patterns in health data, such as allergies and medications, that will improve their ability to treat patients appropriately. 
+* **Enable better lab integration** - Labs often refuse to integrate with small private practices. With Healthchain, health data will be decentralized and standardized, making integration easy.
+* **Improve infrastructure** - Developing economies can avoid the infrastructure problems and inefficiencies created by more advanced economies before blockchain technology became available.
+* **Enable community around diseases** - Patients become able to participate in a community of others with similar health profiles.
+* **Ensure immutability of data** - Records that prevent fraud, like revocation lists for patient prescriptions, can be secured using blockchain technology.
+* **Launch new era of database efficiency:**
+- Data storage (IPFS allows decentralized storage of petabytes of data)
+- Easier scalability
+- Lower latency
+- Customers no longer worry that their data will be mined
+- Preservation of data no longer depends on any single service provider staying in business
+- Share data from wearable devices with doctors
+- HL7 interface allows easy data import and export
+- API development on the Healthchain platform enables a new app ecosystem
 
-Giving custody of health data to patients will remove many market imperfections.
 
-Currently, every patient's data is spread across numerous health care clinics, hospitals, labs, pharmacies, and insurance companies. 
-
-Patient custody will allow the sharing of health data across organizational boundaries, dramatically increasing transparency and efficiency while maintaining privacy.
-
-### Create new efficiencies 
-
-* Patients who join the healthchain network will be able to effortlessly share data generated by wearable devices with their doctors.
-
-* An HL7 interface will allow easy data import and export
-
-* API development on the healthchain platform enables a new app ecosystem
-
-### Reduce the cost of health insurance
-
-With all of my information stored on a decentralized, tamper-proof database, I can easily give insurance companies access to my health data and allow them to compete for my choice of insurance policy. This innovation may even lead to peer-to-peer insurance exchanges, where individuals could bid to insure me.
-
-### Lift the burden of database management from doctors
-
-A new graduate will not need to run a central EHR system. Since the data is now decentralized, she will be able to see the complete medical data of each patient. 
-
-### Make healthcare more personal and less corporate
-
-Without the burden of database management, new doctors will find it easier to run a more personal private clinic.
-
-### Reduce cost of medications 
-
-Once your prescription is on HealthChain, pharmacies compete to offer you the best price for your medications, which are then shipped to your door.
-
-The only reason we do not have this innovation already is that patients do not yet have custody of their data.
-
-### Enable better pharmacy integration
-
-First world problem of Savant Care spending 1.5 years of development effort.
-
-Developing world problem of there being no infrastructure.
-
-Deliver savings to pharmacies (most profits go to PBMs).
-
-### Reduce cost by catching insurance fraud 
-
-When health data is stored in a blockchain database, a clinic will not be able to bill two patients from two different insurance companies seeing the same provider at the same time.
-
-### Enable better research
-
-Imagine a future where a researcher from Stanford announces that they will pay 1 token to every cancer patient who makes available their medical records for a new cancer study. The patients interested add the public key of Stanford University, and their medical data immediately becomes available to the researcher.
-
-### Enable better diagnosis
-
-I suffer from sleep apnea. Currently, I see a sleep doctor at Stanford and I find it very hard to pursue a second opinion, as the process of sharing my medical data from Stanford with another doctor is too cumbersome. With HealthChain, I will be able to seek a second opinion just be adding the public key of another doctor to my health records.
-
-### Enable better lab integration
-
-First world problem of labs refusing to integrate with Savant Care since we were too small.
-
-Developing world problem of there being no infrastructure.		
-
-### Enable community around diseases
-
-I would like to participate in a community of others with similar health profile like mine.
-
-### Launch new era of database efficiency:
-
-* Reduced costs of data storage (IPFS allows decentralized storage of petabytes of data)
-
-* Easier scalability
-
-* Lower latency
-
-* Customers no longer worry that their data will be mined
-
-* Preservation of data no longer depends on any single service provider staying in business
-
-### Ensure immutability of data via blockchain
-
-### Larger impact in developing countries compared to developed countries
 
 ## 4. How will tokenization help?
 
