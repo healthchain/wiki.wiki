@@ -15,81 +15,77 @@ This is the potential future.
 
 ### Table of Contents
 
-   * [The Problem](#the-problem)
-      * [Custody](#custody)
-      * [Fragmentation](#fragmentation)
-      * [Duplication](#duplication)
-      * [Centralization](#centralization)
-      * [Isolation](#isolation)
-      * [Increased administrative costs](#increased-administrative-costs)
-   * [Why the problem exists](#why-the-problem-exists)
-   * [How will decentralization help?](#how-will-decentralization-help)
-      * [Give health data custody to patients](#give-health-data-custody-to-patients)
-      * [Create new efficiencies](#create-new-efficiencies)
-      * [Reduce the cost of health insurance](#reduce-the-cost-of-health-insurance)
-      * [Lift the burden of database management from doctors](#lift-the-burden-of-database-management-from-doctors)
-      * [Make healthcare more personal and less corporate](#make-healthcare-more-personal-and-less-corporate)
-      * [Reduce cost of medications](#reduce-cost-of-medications)
-      * [Enable better pharmacy integration](#enable-better-pharmacy-integration)
-      * [Reduce cost by catching insurance fraud](#reduce-cost-by-catching-insurance-fraud)
-      * [Enable better research](#enable-better-research)
-      * [Enable better diagnosis](#enable-better-diagnosis)
-      * [Enable better lab integration](#enable-better-lab-integration)
-      * [Enable community around diseases](#enable-community-around-diseases)
-      * [Launch new era of database efficiency:](#launch-new-era-of-database-efficiency)
-      * [Ensure immutability of data via blockchain](#ensure-immutability-of-data-via-blockchain)
-      * [Larger impact in developing countries compared to developed countries](#larger-impact-in-developing-countries-compared-to-developed-countries)
-   * [How will tokenization help?](#how-will-tokenization-help)
-      * [Enable the network effect](#enable-the-network-effect)
-      * [Deliver savings to pharmacies](#deliver-savings-to-pharmacies)
-      * [Incentivize early adopters](#incentivize-early-adopters)
-      * [‘Bootstrap’ the network](#bootstrap-the-network)
-      * [Enable value exchange in the market](#enable-value-exchange-in-the-market)
-      * [Maintain value as reward for behavior](#maintain-value-as-reward-for-behavior)
-   * [The HealthChain network](#the-healthchain-network)
-      * [<strong>Ref:</strong>](#ref)
-   * [The value of health tokens](#the-value-of-health-tokens)
-   * [The Nonprofit HealthChain Foundation](#the-nonprofit-healthchain-foundation)
-      * [Foundation Governance](#foundation-governance)
-   * [10. How many tokens will be issued?](#10-how-many-tokens-will-be-issued)
-      * [20\x to Savant care](#20-to-savant-care)
-      * [80\x to Health chain foundation (NOTE:  Some ideas from Filecoin token economics <a href="https://coinlist.co/static/media/Filecoin-Sale-Economics.0ae9a53f.pdf">https://coinlist.co/static/media/Filecoin-Sale-Economics.0ae9a53f.pdf</a> )](#80-to-health-chain-foundation-note--some-ideas-from-filecoin-token-economics-httpscoinlistcostaticmediafilecoin-sale-economics0ae9a53fpdf-)
-   * [The token sale process](#the-token-sale-process)
-   * [The Team](#the-team)
-      * [Dr. Vidushi Savant, MD -- Clinical Faculty, Stanford University Hospital; Co-Founder and Chief Medical Officer of Savant Care](#dr-vidushi-savant-md----clinical-faculty-stanford-university-hospital-co-founder-and-chief-medical-officer-of-savant-care)
-      * [Dr. Sonia Parikh, MD -- Psychiatrist; Chief Medical Advisor, Savant Care](#dr-sonia-parikh-md----psychiatrist-chief-medical-advisor-savant-care)
-      * [Vikas Kedia -- CEO/CTO and Co-Founder of Savant Care; Founder &amp; CEO, InterNext Technologies; Founder &amp; CEO, Securities Performance Algorithms](#vikas-kedia----ceocto-and-co-founder-of-savant-care-founder--ceo-internext-technologies-founder--ceo-securities-performance-algorithms)
-   * [Why HealthChain is the best blockchain solution for healthcare](#why-healthchain-is-the-best-blockchain-solution-for-healthcare)
-   * [8. What are the release phases?](#8-what-are-the-release-phases)
-      * [1. Patient custody of healthcare data.](#1-patient-custody-of-healthcare-data)
-      * [2. Life style disease behavior modification](#2-life-style-disease-behavior-modification)
-      * [3. Use blockchain to improve the lab integration](#3-use-blockchain-to-improve-the-lab-integration)
-      * [4. Use blockchain to improve the pharmacy integration](#4-use-blockchain-to-improve-the-pharmacy-integration)
-      * [5. Use blockchain to enable medical charitable giving.](#5-use-blockchain-to-enable-medical-charitable-giving)
-      * [6. Remove the claim filing industry](#6-remove-the-claim-filing-industry)
-      * [7. Deploy a distributed EHR using Savant Care tech](#7-deploy-a-distributed-ehr-using-savant-care-tech)
-   * [9. How will you overcome the UX of PKI?](#9-how-will-you-overcome-the-ux-of-pki)
-   * [What success looks like](#what-success-looks-like)
-   * [11. Will the token sale be open to US investors?](#11-will-the-token-sale-be-open-to-us-investors)
-      * [If services are launched before token sale](#if-services-are-launched-before-token-sale)
-      * [If services are not launched before token sale](#if-services-are-not-launched-before-token-sale)
-   * [12. How will the tokens be marketed?](#12-how-will-the-tokens-be-marketed)
-   * [13. What technology will you use?](#13-what-technology-will-you-use)
-      * [Blockchain](#blockchain)
-         * [Option 1: Etherium](#option-1-etherium)
-         * [Option 2: Fork of steem](#option-2-fork-of-steem)
-      * [Identity](#identity)
-         * [Option 1: uPort.](#option-1-uport)
-         * [Option 2: steemit](#option-2-steemit)
-      * [Data Storage](#data-storage)
-      * [Encryption](#encryption)
-      * [Frontend (NOTE:  Similar apps: <a href="https://github.com/worknation/work.nation">https://github.com/worknation/work.nation</a> )](#frontend-note--similar-apps-httpsgithubcomworknationworknation-)
-   * [14. What are the social presences?](#14-what-are-the-social-presences)
-   * [15. Do you have some mockups of user experience?](#15-do-you-have-some-mockups-of-user-experience)
-   * [16. What will be the model of initial token sale?](#16-what-will-be-the-model-of-initial-token-sale)
-   * [17. How will the health tokens be used?](#17-how-will-the-health-tokens-be-used)
-
-
+ * [1. The Problem](#1-the-problem)
+     * [Custody](#custody)
+     * [Fragmentation](#fragmentation)
+     * [Duplication](#duplication)
+     * [Centralization](#centralization)
+     * [Isolation](#isolation)
+     * [Increased administrative costs](#increased-administrative-costs)
+ * [2. Why the problem exists](#2-why-the-problem-exists)
+     * [The gatekeepers of today’s data have no incentive to innovate.](#the-gatekeepers-of-todays-data-have-no-incentive-to-innovate)
+ * [3. How will decentralization help?](#3-how-will-decentralization-help)
+         * [Give health data custody to patients](#give-health-data-custody-to-patients)
+         * [Create new efficiencies](#create-new-efficiencies)
+         * [Reduce the cost of health insurance](#reduce-the-cost-of-health-insurance)
+         * [Lift the burden of database management from doctors](#lift-the-burden-of-database-management-from-doctors)
+         * [Make healthcare more personal and less corporate](#make-healthcare-more-personal-and-less-corporate)
+         * [Reduce cost of medications](#reduce-cost-of-medications)
+         * [Enable better pharmacy integration](#enable-better-pharmacy-integration)
+         * [Reduce cost by catching insurance fraud](#reduce-cost-by-catching-insurance-fraud)
+         * [Enable better research](#enable-better-research)
+         * [Enable better diagnosis](#enable-better-diagnosis)
+         * [Enable better lab integration](#enable-better-lab-integration)
+         * [Enable community around diseases](#enable-community-around-diseases)
+         * [Launch new era of database efficiency:](#launch-new-era-of-database-efficiency)
+         * [Ensure immutability of data via blockchain](#ensure-immutability-of-data-via-blockchain)
+         * [Larger impact in developing countries compared to developed countries](#larger-impact-in-developing-countries-compared-to-developed-countries)
+ * [4. How will tokenization help?](#4-how-will-tokenization-help)
+         * [Enable the network effect](#enable-the-network-effect)
+         * [Deliver savings to pharmacies](#deliver-savings-to-pharmacies)
+         * [Incentivize early adopters](#incentivize-early-adopters)
+         * [‘Bootstrap’ the network](#bootstrap-the-network)
+         * [Enable value exchange in the market](#enable-value-exchange-in-the-market)
+         * [Maintain value as reward for behavior](#maintain-value-as-reward-for-behavior)
+ * [5. The HealthChain network](#5-the-healthchain-network)
+         * [Ref:](#ref)
+ * [6. The value of health tokens](#6-the-value-of-health-tokens)
+ * [7. The Nonprofit HealthChain Foundation](#7-the-nonprofit-healthchain-foundation)
+ * [8. How many tokens will be issued?](#8-how-many-tokens-will-be-issued)
+ * [9. The Team](#9-the-team)
+         * [Dr. Vidushi Savant, MD -- Clinical Faculty, Stanford University Hospital; Co-Founder and Chief Medical Officer of Savant Care](#dr-vidushi-savant-md----clinical-faculty-stanford-university-hospital-co-founder-and-chief-medical-officer-of-savant-care)
+         * [Dr. Sonia Parikh, MD -- Psychiatrist; Chief Medical Advisor, Savant Care](#dr-sonia-parikh-md----psychiatrist-chief-medical-advisor-savant-care)
+         * [Vikas Kedia -- CEO/CTO and Co-Founder of Savant Care; Founder &amp; CEO, InterNext Technologies; Founder &amp; CEO, Securities Performance Algorithms](#vikas-kedia----ceocto-and-co-founder-of-savant-care-founder--ceo-internext-technologies-founder--ceo-securities-performance-algorithms)
+ * [10. Why HealthChain is the best blockchain solution for healthcare](#10-why-healthchain-is-the-best-blockchain-solution-for-healthcare)
+ * [11. What are the release phases?](#11-what-are-the-release-phases)
+         * [Patient custody of healthcare data.](#patient-custody-of-healthcare-data)
+         * [Life style disease behavior modification](#life-style-disease-behavior-modification)
+         * [Use blockchain to improve the lab integration](#use-blockchain-to-improve-the-lab-integration)
+         * [Use blockchain to improve the pharmacy integration](#use-blockchain-to-improve-the-pharmacy-integration)
+         * [Use blockchain to enable medical charitable giving.](#use-blockchain-to-enable-medical-charitable-giving)
+         * [Remove the claim filing industry](#remove-the-claim-filing-industry)
+         * [Deploy a distributed EHR using Savant Care tech](#deploy-a-distributed-ehr-using-savant-care-tech)
+         * [How will you overcome the UX of PKI?](#how-will-you-overcome-the-ux-of-pki)
+ * [12. What success looks like](#12-what-success-looks-like)
+ * [13. Will the token sale be open to US investors?](#13-will-the-token-sale-be-open-to-us-investors)
+ * [14. What technology will you use?](#14-what-technology-will-you-use)
+         * [Blockchain](#blockchain)
+            * [Option 1: Etherium](#option-1-etherium)
+            * [Option 2: Fork of steem](#option-2-fork-of-steem)
+         * [Identity](#identity)
+            * [Option 1: uPort.](#option-1-uport)
+            * [Option 2: steemit](#option-2-steemit)
+         * [Data Storage](#data-storage)
+         * [Encryption](#encryption)
+         * [Frontend](#frontend)
+ * [15. What are the social presences?](#15-what-are-the-social-presences)
+ * [16. Do you have screenshots of the actual product?](#16-do-you-have-screenshots-of-the-actual-product)
+ * [17. What will be the model of initial token sale?](#17-what-will-be-the-model-of-initial-token-sale)
+ * [18. How will the health tokens be used?](#18-how-will-the-health-tokens-be-used)
+ * [19. Notes, References and Further Reading](#19-notes-references-and-further-reading)
+         * [Notes](#notes)
+         * [References](#references)
+         * [Further reading](#further-reading)
 
 ## 1. The Problem
 
@@ -167,7 +163,7 @@ All of this leads to increased healthcare costs for the consumer:
 
 ## 3. How will decentralization help?
 
-A decentralized health network (NOTE:  For an  centralized alternative see ELGA in Austria https://www.bmgf.gv.at/cms/home/attachments/1/7/2/CH1538/CMS1458292318057/1511_elga_the_electronic_health_record_in_austria.pdf ) will allow us to accomplish the following:
+A decentralized health network (NOTE:  For an  centralized alternative see ELGA in Austria [<sup>[2]</sup>](https://www.bmgf.gv.at/cms/home/attachments/1/7/2/CH1538/CMS1458292318057/1511_elga_the_electronic_health_record_in_austria.pdf ) will allow us to accomplish the following:
 
 ### Give health data custody to patients
 
@@ -315,13 +311,13 @@ The access privileges and costs to the various users of the HealthChain network 
 
 * 10% to the health chain foundation
 
-Because the value is in the network, we want "health ecosystem participants," i.e., **patients** and **medical service providers**, to join the network as easily as possible. The larger their number, the greater the value of the network. A large network entices market participants to adopt healthchain as industry protocol. (NOTE: Note: We will not allow advertisements of any kind on the network. We want health decisions to be based only on the efficacy of a treatment and its appropriateness for each patient, not on an entity’s ability to buy advertisements.)
+Because the value is in the network, we want "health ecosystem participants," i.e., patients and medical service providers to join the network as easily as possible. The larger their number, the greater the value of the network. A large network entices market participants to adopt healthchain as industry protocol. (NOTE: Note: We will not allow advertisements of any kind on the network. We want health decisions to be based only on the efficacy of a treatment and its appropriateness for each patient, not on an entity’s ability to buy advertisements.)
 
-Our philosophy is that** **only entities that immediately and directly profit from access to the network should pay a fee. For example, if 5 **pharmacies **place bids to fill your prescription, only the winning pharmacy pays a fee. This arrangement encourages more pharmacies to bid on patient prescriptions and begin to profit from healthchain right away.
+Our philosophy is that only entities that immediately and directly profit from access to the network should pay a fee. For example, if 5 pharmacies place bids to fill your prescription, only the winning pharmacy pays a fee. This arrangement encourages more pharmacies to bid on patient prescriptions and begin to profit from healthchain right away.
 
-We ask different transaction costs for pharmacies and **researchers** because for pharmacies, the value is in the fulfillment of prescriptions, which comes from access to the database but not from the data itself. For researchers, the value is in the data itself.
+We ask different transaction costs for pharmacies and researchers because for pharmacies, the value is in the fulfillment of prescriptions, which comes from access to the database but not from the data itself. For researchers, the value is in the data itself.
 
-### **Ref:**
+### Ref:
 
 1. [http://www.kff.org/health-costs/state-indicator/total-retail-rx-drugs/?currentTimeframe=0&sortModel={"colId":"Location","sort":"asc"}](http://www.kff.org/health-costs/state-indicator/total-retail-rx-drugs/?currentTimeframe=0&sortModel=%7B%22colId%22:%22Location%22,%22sort%22:%22asc%22%7D)
 
@@ -363,31 +359,14 @@ The HealthChain foundation will be responsible for the following:
 
 5. Community-building
 
-## Foundation Governance
 
-.
-
-The HealthChain Foundation will have three directors, and make its decisions using RFCs published on these forums.
-
-For the health network to succeed, three different skill sets will be required:
-
-    1. Game theory and market design
-
-    2. Computer science.
-
-    3. Medical doctor
-
-Therefore, our three directors will consist of one expert from each of these fields.
-
-# 10. How many tokens will be issued?
+## 8. How many tokens will be issued?
 
 * 80% of tokens are given to the nonprofit HealthChain Foundation.
 
 * 20% of tokens are given to HealthChain founders for incubating the idea of HealthChain and getting a perpetual license to their technology of health modeling language, emr, patient portal, hl7 engine and pharmacy network integration. 6 year linear vesting schedule. For research, engineering, license to SC EMR.
 
-## 80% to Health chain foundation 
-
-## 8. The Team
+## 9. The Team
 
 Our team previously founded Savant Care, an outpatient psychiatry practice in Palo Alto that also conducts research and development of machine learning algorithms, neural networks, and artificial intelligence for use in tracking and predicting mental health issues. We also created a complete Electronic Medical Record (EMR) software that features a conversational UI.
 
@@ -463,13 +442,13 @@ In 2012, Vikas co-founded Savant Care with Dr. Savant and Dr. Parikh. In his dua
 
 * Linux, AWS, Mysql, Nginx (Advanced)
 
-# Why HealthChain is the best blockchain solution for healthcare
+## 10. Why HealthChain is the best blockchain solution for healthcare
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_5.png)
 
-# 8. What are the release phases?
+## 11. What are the release phases?
 
-## 1. Patient custody of healthcare data.
+### Patient custody of healthcare data.
 
 Log into website. Fax to health care provider. They fax back the health care data in the data interchange format agreed by the industry.  (NOTE:  https://en.wikipedia.org/wiki/Fast_Healthcare_Interoperability_Resources )
 
@@ -485,29 +464,29 @@ Five benefits:
 
 5. You can make Insurance companies bid on insuring you. Now they can look at your data and give you insurance quotes.
 
-## 2. Life style disease behavior modification
+### Life style disease behavior modification
 
 Connect blockchain to health monitoring devices and give health tokens for positive behavior.
 
-## 3. Use blockchain to improve the lab integration
+### Use blockchain to improve the lab integration
 
-## 4. Use blockchain to improve the pharmacy integration 
+### Use blockchain to improve the pharmacy integration 
 
-## 5. Use blockchain to enable medical charitable giving.
+### Use blockchain to enable medical charitable giving.
 
-## 6. Remove the claim filing industry 
+### Remove the claim filing industry 
 
 Since now the traditional insurance companies can see claims through this central database. Coding will still remain.
 
-## 7. Deploy a distributed EHR using Savant Care tech
+### Deploy a distributed EHR using Savant Care tech
 
 Delivered over the ipfs network to interact with this data. Private practices will not need to buy EHR softwares any more.
 
-# 9. How will you overcome the UX of PKI?
+### How will you overcome the UX of PKI?
 
 Users will log into the system with a password. This will generate a private key on the fly. The key will be stored only on the client side and will not be sent to the server.  (NOTE:  http://wwwtyro.github.io/cryptico/ )
 
-# What success looks like
+## 12. What success looks like
 
 When my patient says, "Send my prescription to healthchain"
 
@@ -523,7 +502,7 @@ When I earn $100 this year from offering my de-identified health data to medical
 
 When I can find 1000 patients with matching criteria for my study on "melatonin usage in delirium" instantly, instead of waiting for 6+ months
 
-# 11. Will the token sale be open to US investors?
+## 13. Will the token sale be open to US investors?
 
 We have to answer 2 key questions:
 1. Is this a utility token
@@ -537,77 +516,39 @@ Before buying the tokens we ask for the identity of the person contributing.
 
 Each person should consult his/her own legal advisor. 
 
-# 12. How will the tokens be marketed?
+## 14. What technology will you use?
 
-MSM
+### Blockchain
 
-	New york times
-
-	Washington post
-
-	Forbes
-
-	Reuters
-
-	CNN
-
-	Wall street journal
-
-	Bloomberg
-
-Meetup talks
-
-	Etherium bay area talk on 7th september
-
-Blogs
-
-	Huff post
-
-	Buzz feed
-
-Youtube interviews
-
-Reddit AMA’s
-
-Twitter engagement.
-
-Product beta.
-
-	Launching on 1st september.
-
-# 13. What technology will you use?
-
-## Blockchain
-
-### Option 1: Etherium
+#### Option 1: Etherium
 
 -ves:
 
 1. Each transaction would cost gas.
 
-### Option 2: Fork of steem
+#### Option 2: Fork of steem
 
 -ves:
 
 1. Significantly more development effort.
 
-## Identity
+### Identity
 
-### Option 1: uPort. 
+#### Option 1: uPort. 
 
 -ves:
 
 My mom will find uport hard to use. 
 
-### Option 2: steemit
+#### Option 2: steemit
 
 Easier to use compared to uPort
 
-## Data Storage
+### Data Storage
 
 IPFS file system with API’s to read and write medical data. Use IPNS to get to the latest data.
 
-## Encryption
+### Encryption
 
 Medical data before being put on the IPFS is encrypted using the public key of the patient. So that only the patient can decrypt it.
 
@@ -617,11 +558,11 @@ Use chain of trust to give access to a larger group of people.
 
 Patients can add the public key of a person they want to give access to their data.
 
-## Frontend
+### Frontend
 
 React/angualrjs
 
-# 14. What are the social presences?
+## 15. What are the social presences?
 
 [https://github.com/healthchain](https://github.com/healthchain) 
 
@@ -636,7 +577,7 @@ React/angualrjs
 [https://www.healthchain.global/forums/](https://www.healthchain.global/forums/) 
 
 
-# 15. Do you have some mockups of user experience?
+## 16. Do you have screenshots of the actual product?
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_3.jpg)
 
@@ -645,7 +586,7 @@ React/angualrjs
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_5.jpg)
 
 
-# 16. What will be the model of initial token sale?
+## 17. What will be the model of initial token sale?
 
 A proposal was made to the foundation to sell 120 million tokens. Price per token  = CEILING(HLT sold in M/8)*0.25. This proposal passed.
 ![image alt text](
@@ -653,7 +594,7 @@ https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRi
 
 ![image alt text](https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=591540247&format=image)
 
-# 17. How will the health tokens be used?
+## 18. How will the health tokens be used?
 
 Medical service providers (Hospitals, private clinics, Labs) and patients can read/write data onto the health chain for free.
 
@@ -681,10 +622,10 @@ Pharmacy bonus pool of 100 million tokens:
 Every time the bonus pool halves the reward halves.
 Every referral from an HC user who joins the network the HC user get 25% of the tokens earned by his referral.
 
-# 18. Notes, References and Further Reading
+## 19. Notes, References and Further Reading
 
-## Notes
+### Notes
 
-## References
+### References
 
-## Further reading
+### Further reading
