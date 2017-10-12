@@ -1,18 +1,4 @@
-# Healthchain: Fixing healthcare with blockchain technology
-
-For comments, email: vsavant@stanford.edu
-
-**─**
-
-Vidushi Savant, MD
-
-Stanford University / Savant Care 
-
-401 Quarry Rd
-
-Stanford, CA 94305
-
-# Introduction
+# A next generation health care network
 
 **A large portion of healthcare costs are unnecessary.** They are caused by the wasteful management of patient data and perpetuated by industries that now benefit from this wastefulness. For e.g. in the US there is 10 admin for every 1 doctor.  [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
