@@ -651,7 +651,7 @@ React/angualrjs
 
 [https://www.youtube.com](https://www.youtube.com/channel/UCEnq0iiM0V-YwjVdDjTzgDQ/playlists) 
 
-[https://t.me/health_chain](https://t.me/health_chain) -> Telegram global public chat 
+[https://t.me/health_chain](https://t.me/health_chain) 
 
 [https://www.reddit.com/r/healthchain/](https://www.reddit.com/r/healthchain/) 
 
