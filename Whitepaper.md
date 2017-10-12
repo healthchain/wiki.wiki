@@ -710,6 +710,8 @@ A proposal was made to the foundation to sell 120 million tokens. Price per toke
 ![image alt text](
 https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=1272308993&format=image)
 
+![image alt text](https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=591540247&format=image)
+
 # 17. How will the health tokens be used?
 
 Medical service providers (Hospitals, private clinics, Labs) and patients can read/write data onto the health chain for free.
