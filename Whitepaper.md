@@ -706,87 +706,9 @@ React/angualrjs
 
 # 16. What will be the model of initial token sale?
 
-During the initial token sale 200,000,000 healthtokens will be sold.
-
-Scenario1: Price of HCN = MAX (1,  amount raised / $10,000,000)
-
-Problems with the above approach:
-
-Till the time 10M USD are raised there is no FOMO.
-
-I want the fomo to be there at the begining.
-
-Scenario 2: Price of HCN = MAX (10 cents,  amount raised / $1,000,000) cents.
-
-There is bigger FOMO here since 1M USD will be reached sooner than in Scenario 1.
-
-Between 1M and 2M USD raised the price will be $2. And there will be FOMO since the price will soon go to $3 / HCN
-
-At $10M raised the price will be $1.
-
--ve: Too many HCN’s are sold. Since at 1million USD raised the number of HCN sold is 10 million.
-
-So for the first 10 million USD raised the number of HCN sold is
-
-<table>
-  <tr>
-    <td>HCN Sold</td>
-    <td>Price of 1 HCN in cents</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>10M HCN</td>
-    <td>10 cents / HCN</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>5M HCN  </td>
-    <td>20 cents / HCN</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>3.33 HCN </td>
-    <td>30 cents / HCN</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>2.5M HCN</td>
-    <td>40 cents / HCN</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>1.6M HCN </td>
-    <td>(price is 60 cents / HCN) </td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>1.42M HCN) 
-</td>
-    <td>(price is 70 cents / HCN</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>1.25M HCN 
-</td>
-    <td>(price is 80 cents / HCN) </td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>1.11M HCN
-</td>
-    <td>(price is 90 cents / HCN</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>1M HCN 
-</td>
-    <td>(price is 100 cents / HCN)</td>
-    <td></td>
-  </tr>
-</table>
-
-
- 
+A proposal was made to the foundation to sell 120 million tokens. Price per token  = CEILING(A2/8)*0.25. This proposal passed.
+![image alt text](
+https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=1272308993&format=image)
 
 # 17. How will the health tokens be used?
 
