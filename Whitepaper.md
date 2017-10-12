@@ -399,37 +399,9 @@ Therefore, our three directors will consist of one expert from each of these fie
 
 * 80% of tokens are given to the nonprofit HealthChain Foundation.
 
-* 20% of tokens are given to HealthChain founders for incubating the idea of HealthChain and getting a perpetual license to their technology of health modeling language, emr, patient portal, hl7 engine and pharmacy network integration.
+* 20% of tokens are given to HealthChain founders for incubating the idea of HealthChain and getting a perpetual license to their technology of health modeling language, emr, patient portal, hl7 engine and pharmacy network integration. 6 year linear vesting schedule. For research, engineering, license to SC EMR.
 
-* The total number of tokens will be X.
-
-Our goal is to give a 10x multiple to the people who believe in our vision and are willing to take the risk.
-
-As per reference 1, we have calculated that the value of the token when the market is operational will be $10. Hence the total number of tokens should be 1.2 billion.
-
-7 billion tokens.
-
-## 20% to Savant care
-
-Genesis allocation, 6 year linear vesting schedule. For research, engineering, license to SC EMR.
-
-## 80% to Health chain foundation (NOTE:  Some ideas from Filecoin token economics https://coinlist.co/static/media/Filecoin-Sale-Economics.0ae9a53f.pdf )
-
-# The token sale process
-
-T-90 to T-61: 90 to 61 days before the ICO: 70% of $1
-
-T-60 to T-31: 60 to 31 days before the ICO: 80% of $1
-
-T-30 to T-1: 30 to 1 days before the ICO: 90% of $1
-
-On the day of ICO (T): $1
-
-The ICO lasts for 30 days and during these 30 days the token price increases linearly as per the following formula:
-
-Token price = max (1, amount raised / twice of pre-sale raise) dollars.
-
-Total number of tokens to be sold = 120 million.
+## 80% to Health chain foundation 
 
 # The Team
 
@@ -669,31 +641,24 @@ Use chain of trust to give access to a larger group of people.
 
 Patients can add the public key of a person they want to give access to their data.
 
-## Frontend (NOTE:  Similar apps: https://github.com/worknation/work.nation )
+## Frontend
 
 React/angualrjs
 
 # 14. What are the social presences?
 
-[https://www.healthchain.global/](https://www.healthchain.global/) 
+[https://github.com/healthchain](https://github.com/healthchain) 
 
-[https://github.com/healthchain](https://github.com/healthchain)  (from [vs@savantcare.com](mailto:vs@savantcare.com))
-
-[https://www.reddit.com/r/healthchain/](https://www.reddit.com/r/healthchain/) (topgubsiliconvalley / kedia.vikas@gmail.com)
-
-[https://www.facebook.com/healthchain/](https://www.facebook.com/healthchain/) from [kedia.vikas@gmail.com](mailto:kedia.vikas@gmail.com) fb a/c this is a page.
-
-[https://www.tumblr.com/blog/healthchain](https://www.tumblr.com/blog/healthchain)  (from [vk@savantcare.com](mailto:vk@savantcare.com))
-
-[https://www.pinterest.com/healthchain/](https://www.pinterest.com/healthchain/) (from [vsavant@stanford.edu](mailto:vsavant@stanford.edu))
-
-[https://www.youtube.com](https://www.reddit.com/r/healthchain/) (from [vs@stanford.edu](mailto:vs@stanford.edu) There are other healthchain channels also.)
-
-[https://twitter.com/ourhealthchain](https://twitter.com/ourhealthchain) (from [vk@savantcare.com](mailto:vk@savantcare.com))
-
-[https://www.healthchain.global/forums/](https://www.healthchain.global/) Oauth login from google ( [kedia.vikas@gmail.com](mailto:kedia.vikas@gmail.com) ) Twitter and github
+[https://www.youtube.com](https://www.youtube.com/channel/UCEnq0iiM0V-YwjVdDjTzgDQ/playlists) 
 
 [https://t.me/health_chain](https://t.me/health_chain) -> Telegram global public chat 
+
+[https://www.reddit.com/r/healthchain/](https://www.reddit.com/r/healthchain/) 
+
+[https://twitter.com/ourhealthchain](https://twitter.com/ourhealthchain) 
+
+[https://www.healthchain.global/forums/](https://www.healthchain.global/forums/) 
+
 
 # 15. Do you have some mockups of user experience?
 
