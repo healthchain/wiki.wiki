@@ -66,7 +66,7 @@ Now that we have the technology we need, we face a different problem: **The gate
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_4.png)
 
-### 3. Why decentralization is the solution
+### 3. Why decentralization
 
 A decentralized health network (NOTE:  For an  centralized alternative see ELGA in Austria [<sup>[2]</sup>](https://www.bmgf.gv.at/cms/home/attachments/1/7/2/CH1538/CMS1458292318057/1511_elga_the_electronic_health_record_in_austria.pdf) will allow us to accomplish the following:
 
@@ -83,49 +83,19 @@ A decentralized health network (NOTE:  For an  centralized alternative see ELGA 
 * **Improve infrastructure** - Developing economies can avoid the infrastructure problems and inefficiencies created by more advanced economies before blockchain technology became available.
 * **Enable community around diseases** - Patients become able to participate in a community of others with similar health profiles.
 * **Ensure immutability of data** - Records that prevent fraud, like revocation lists for patient prescriptions, can be secured using blockchain technology.
-* **Launch new era of database efficiency:**
-- Data storage (IPFS allows decentralized storage of petabytes of data)
-- Easier scalability
-- Lower latency
-- Customers no longer worry that their data will be mined
-- Preservation of data no longer depends on any single service provider staying in business
-- Share data from wearable devices with doctors
-- HL7 interface allows easy data import and export
-- API development on the Healthchain platform enables a new app ecosystem
 
+### 4. Why tokenization
 
+By offering tokens that carry real value, Healthchain participants can "defibrillate" the healthcare industry out of inertia by creating marketplaces where none had existed before. This allows Healthchain to offer nearly all market participants an opportunity to profit, rather than as an obstacle to it.
 
-## 4. How will tokenization help?
+Tokenization enables the following:
 
-By offering tokens that carry real value, HealthChain participants can "defibrillate" the healthcare industry out of inertia by creating marketplaces where none had existed before.
-
-This allows us to present HealthChain to all market participants as an opportunity to profit, rather than as an obstacle to it. The last thing we want is for market participants to feel we exist merely to bully them into obsolescence with flashy new technology.
-
-Tokenization also allows Healthchain to accomplish the following:
-
-### Enable the network effect
-
-The value of health tokens is backed by the business they create: protocol development, and the exchange of data between healthchain entities.
-
-### Deliver savings to pharmacies
-
-The average retail pharmacy’s profit margin is around 12%, as most profit is captured by PBMs.
-
-### Incentivize early adopters
-
-Tokenization allows HealthChain to reward users who believe in our vision and are willing to provide the initial spark of momentum. 
-
-### ‘Bootstrap’ the network
-
-A fair accounting system that reflects each person's contribution is essential for inspiring participation in the HealthChain community.
-
-### Enable value exchange in the market		
-
-Healthchain is a market, with patients in control of their data on the supply side and researchers who want access to the data on the demand side. Introducing a currency enables value exchange in the market.
-
-### Maintain value as reward for behavior
-
-If your government passes a law requiring the use of HealthChain’s decentralized health care database, tokens will retain their value, as they allow us to reward desired behaviors and encourage improvements in prescription non-compliance and lifestyle diseases, each of which constitutes a significant percentage of healthcare costs. 
+* **Create network effects** - The value of health tokens is backed by the business they create: protocol development, and the exchange of data between healthchain entities.
+* **Savings for pharmacies** - The average retail pharmacy’s profit margin is around 12%, as most profit is captured by PBMs. (source)
+* **Incentives for early adopters** - Tokenization allows Healthchain to reward early adopters who join the network and make it valuable for other market participants.
+* **Fair and transparent accounting** - An accounting system that reflects each person's contribution is essential for inspiring participation in the Healthchain community.
+* **Value exchange in the market** - Healthchain creates a market with patients in control of their data on the supply side and researchers who want access to the data on the demand side. 
+* **Reinforcement of health-positive behavior** - Tokens allow Healthchain to autonomously reward desired behaviors in order to mitigate prescription non-compliance and lifestyle diseases, each of which is responsible for a significant portion of healthcare costs. 
 
 ## 5. The HealthChain network
 
