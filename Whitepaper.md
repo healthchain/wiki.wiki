@@ -1,4 +1,4 @@
-# Fixing healthcare with blockchain technology
+# Healthchain: Fixing healthcare with blockchain technology
 
 For comments, email: vsavant@stanford.edu
 
@@ -20,7 +20,7 @@ Healthchain was born of two professionals from Stanford: a psychiatrist and a se
 
 1. Most of the unnecessary costs of healthcare are systemic, even within esteemed institutions like Stanford.
 
-2. They cannot be circumvented even by founding our own company (which we tried).
+2. They cannot be circumvented even by founding our own company (we tried).
 
 Imagine a world where your health data lives on your cell phone. You will share this data with each new doctor you visit, avoiding repeated tests. Pharmacies will bid on your prescriptions, competing to offer you the lowest prices. Researchers will offer you money for your data, de-identified from your name, for use in their research.
 
@@ -109,7 +109,7 @@ Table of Contents
 
 # The Problem
 
-Healthcare has a multifaceted** information problem**:
+Healthcare has a multifaceted **information problem**:
 
 ## Custody
 
