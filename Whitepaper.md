@@ -108,11 +108,11 @@ Tokenization enables the following:
 - Enable users to submit proposals to Healthchain Foundation to determine allocation of funds
 - Enable users to vote on proposals to the Healthchain Foundation
 
-## 5. The Healthchain network
+## 5. The Healthchain network - Use cases and benefits
 
-### Use cases and benefits
+### Patients
 
-**Patients (Uses)**
+**Uses**
 
 * Upload, access, and share all health data for free
 * Control permissions for their health data
@@ -123,7 +123,7 @@ Tokenization enables the following:
 * Search network of medical service providers to find doctors on Healthchain
 * Book appointments with medical service providers at a discount
 
-**Patients (Benefits)**
+**Benefits**
 
 * Avoid repeated diagnostic tests
 * Reduce medication costs
@@ -131,7 +131,9 @@ Tokenization enables the following:
 * Earn active income
 * Avoid data mining and advertising based on health data
 
-**Medical service providers (Uses)**
+### Medical service providers
+
+**Uses** 
 
 * Join Healthchain network to be discovered by patients
 * Use Healthchain’s state-of-the-art EMR with rapid calendaring and artificial intelligence
@@ -139,7 +141,7 @@ Tokenization enables the following:
 * Graph patient history to improve treatment plans
 * Send prescriptions to Healthchain
 
-**Medical service providers (Benefits)** 
+**Benefits** 
 
 * Acquisition of new patients
 * Reduced burden of database management
@@ -148,19 +150,23 @@ Tokenization enables the following:
 * Improved patient outcomes
 * Reduced liability
 
-**Pharmacies (Uses)**
+### Pharmacies
+
+**Uses**
 
 * Search nearby prescriptions
 * Bid on prescriptions for free
 * Pay 1 HealthBit (0.01 Health tokens) to Healthchain Foundation for each accepted bid
 
-**Pharmacies (Benefits)**
+**Benefits**
 
 * Increased profit margins
 * Reduced PBM overhead
 * Acquisition of new customers
 
-**Researchers (Uses)**
+### Researchers
+
+**Uses**
 
 * Specify a budget for each study
 * Pay 90% of budget to participating patients
@@ -168,17 +174,19 @@ Tokenization enables the following:
 * Quickly find qualifying patients
 * Obtain complete patient health data from one source
 
-**Researchers (Benefits)**
+**Benefits**
 
 * Streamlined data collection process
 * Reduced wait times
 * Accurate budgeting
 
-**Insurance companies (Uses)**
+### Insurance companies
+
+**Uses**
 
 * Offer lower premiums to patients directly
 
-**Insurance companies (Benefits)**
+**Benefits**
 
 * Reduced payouts due to repeated diagnostic tests
 * Reduced payouts due to high medication costs and PBM overhead
@@ -189,11 +197,11 @@ Tokenization enables the following:
 * Reduced payouts due to insurance fraud
 * Reduced payouts due to malpractice
 
-Because the value is in the network, we want "health ecosystem participants," i.e., patients and medical service providers to join the network as easily as possible. The larger their number, the greater the value of the network. A large network entices market participants to adopt healthchain as industry protocol. (NOTE: Note: We will not allow advertisements of any kind on the network. We want health decisions to be based only on the efficacy of a treatment and its appropriateness for each patient, not on an entity’s ability to buy advertisements.)
+A large network entices market participants to adopt healthchain as industry protocol. Therefore, end users are enabled join the network as easily as possible. (Note: Advertisements are not allowed on the network. We believe health decisions should be based only on the efficacy of a treatment and its appropriateness for each patient, and not on an entity’s ability to advertise.)
 
-Our philosophy is that only entities that immediately and directly profit from access to the network should pay a fee. For example, if 5 pharmacies place bids to fill your prescription, only the winning pharmacy pays a fee. This arrangement encourages more pharmacies to bid on patient prescriptions and begin to profit from healthchain right away.
+Only entities that immediately and directly profit from access to the network pay a fee. For example, if five pharmacies place bids to fill one prescription, only the winning pharmacy pays a fee. This arrangement encourages more pharmacies to bid on patient prescriptions and begin to profit from Healthchain right away.
 
-We ask different transaction costs for pharmacies and researchers because for pharmacies, the value is in the fulfillment of prescriptions, which comes from access to the database but not from the data itself. For researchers, the value is in the data itself.
+Pharmacies and researchers have different transaction costs because for pharmacies, the value comes from access to the database but not from the data itself. For researchers, the value comes from the data itself.
 
 ### Ref:
 
