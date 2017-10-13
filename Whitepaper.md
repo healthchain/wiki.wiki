@@ -198,11 +198,15 @@ Tokenization enables the following:
 * Reduced payouts due to insurance fraud
 * Reduced payouts due to malpractice
 
+### Costs to users
+
 A large network entices market participants to adopt healthchain as industry protocol. Therefore, end users are enabled join the network as easily as possible. 
 
 Only entities that immediately and directly profit from access to the network pay a fee. For example, if five pharmacies place bids to fill one prescription, only the winning pharmacy pays a fee. This arrangement encourages more pharmacies to bid on patient prescriptions and begin to profit from Healthchain right away.
 
 Pharmacies and researchers have different transaction costs because for pharmacies, the value comes from access to the database but not from the data itself. For researchers, the value comes from the data itself.
+
+### Advertisements
 
 Advertisements are not allowed on the network. We believe health decisions should be based only on the efficacy of a treatment and its appropriateness for each patient, and not on an entity’s ability to advertise.
 
