@@ -213,48 +213,68 @@ Advertisements are not allowed on the network. We believe health decisions shoul
 
 ## 6. The value of health tokens
 
-Each year, approximately 4 billion prescriptions are written in the United States, and another 10 billion worldwide for a total of 14 billion. Recall that 1 HealthBit = 0.01 Health Tokens. If every pharmacy around the globe uses HealthChain to bid on prescriptions, the HealthChain Foundation will receive 140 million Health Tokens per year.
-
-**These 140 million Health tokens are like a central bank withdrawing supply from the economy.** This will maintain the demand for Health tokens.
-
-If the patient research data market in USD is 10 billion USD, and Health tokens are valued at 1 USD each, the HealthChain Foundation will earn 1 billion Health Tokens by providing researchers with access to health data.
-
-Thus, the HealthChain Foundation can sell  ~1.2 billion Health Tokens in the market each year.
-
-How much will the market be willing to pay for these 1.2 billion Health tokens?
-
-Say we assume that the market is willing to pay 1% of the transaction volume. Subsequently, we assume that the pharmacy market is worth 1000 billion dollars.
-
-Hence the value of 1.2 billion Health tokens will be approx. 11 billion dollars.
-
-## 7. The Nonprofit HealthChain Foundation
+## 7. The Healthchain Foundation
 
 We cannot possibly anticipate all of the needs and market structures that will shape the healthcare industry of the future.
 
-Therefore, we are establishing the HealthChain foundation, a nonprofit organization that will use health tokens to incentivize market participants entrenched in outdated healthcare data markets to join the HealthChain ecosystem.
+Therefore, we are establishing the Healthchain Foundation, which will use health tokens to incentivize market participants. The Foundation will also use tokens to fund software development, pay for storage on the Filecoin network, and cover other maintenance needs.
 
-The Foundation will also use the Healthbits earned from pharmacies and researchers to fund ongoing software development within the HealthChain protocol, pay for storage on the Filecoin network, and cover other maintenance needs.
+The Healthchain foundation will also be responsible for projects like the following:
 
-The HealthChain foundation will be responsible for the following:
+* Raising required capital
 
-1. Incentivizing desired behavior among market participants
+* Academic research through grants 
 
-2. Long-term network governance 
+* Community-building
 
-3. Raising required capital
+### Foundation governance
 
-4. Academic research through grants 
+The Healthchain Foundation is run through an Ethereum smart contract system. Any token holder can make a proposal in the form of an Ethereum transaction to send Ether or to execute a contract, and other token holders can vote for or against the proposal. We chose this structure because we believe the network will collectively have more intelligence than any committee.
 
-5. Community-building
+Once tokens are created, the only way they can leave the Healthchain Foundation is via a successful voting contract. This protects token holders from theft and misappropriation of funds.
 
+**Requirements for proposals**
 
-## 8. How many tokens will be issued?
+* Minimum quorum for proposals: 10% of total tokens - This is the minimum amount of votes a proposal needs before it can be executed.
+* Minutes for debate: 30 days - This is the minimum amount of time that must pass before a proposal can be executed.
+* Margin of votes for majority: Over 50% of the votes
+* Token holders can delegate their voting rights to other token holders on the network.
 
-* 80% of tokens are given to the nonprofit HealthChain Foundation.
+## Token Sale
 
-* 20% of tokens are given to HealthChain founders for incubating the idea of HealthChain and getting a perpetual license to their technology of health modeling language, emr, patient portal, hl7 engine and pharmacy network integration. 6 year linear vesting schedule. For research, engineering, license to SC EMR.
+### Token functions
 
-## 9. The Team
+The functions of health tokens (HLT) are as follows:
+
+* Principal payment unit, internal currency within the Healthchain ecosystem
+* Principal accounting unit for all internal transactions
+* Grants token holder permission to submit proposals to the Healthchain Foundation
+* Grants token holder permission to vote on proposals submitted to the Healthchain Foundation
+* Enables rewards based on user actions (active work)
+* Grants users value based on sharing/disclosing data (passive work)
+* Allows users to purchase services and products within Healthchain ecosystem (e.g., Doctors purchasing EMR software for 1 HLT/month)
+* Allows users to sell services and products within Healthchain ecosystem (e.g., Pharmacies bidding to fulfill prescriptions)
+* Provides incentive to new users to encourage product trial and usage
+
+Token holders **do NOT:**
+
+* Receive a share of Healthchain profits
+* Receive rights associated with formal ownership of Healthchain
+* Gain ability to participate in governance outside of Healthchain Foundation proposals and voting contracts
+
+### Token issuance
+
+* Number of tokens created: 1.2 billion
+* Number of tokens for sale: 120 million
+* 1.1 billion remaining tokens will be held by the Healthchain Foundation
+
+### Token allocation
+
+* 80% of tokens are given to the Healthchain Foundation.
+
+* 20% of tokens are given to Healthchain founders for incubating the idea of Healthchain and getting a perpetual license to their technology of health modeling language, EMR, patient portal, HL7 engine and pharmacy network integration. 6 year linear vesting schedule. For research, engineering, license to SC EMR. **[This needs to be re-worded]**
+
+## 9. Team
 
 Our team previously founded Savant Care, an outpatient psychiatry practice in Palo Alto that also conducts research and development of machine learning algorithms, neural networks, and artificial intelligence for use in tracking and predicting mental health issues. We also created a complete Electronic Medical Record (EMR) software that features a conversational UI.
 
