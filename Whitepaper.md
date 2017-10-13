@@ -247,18 +247,23 @@ When users visit the Healthchain website, they are prompted to create a password
 Healthchain's Electronic Medical Record (EMR) software was developed over 3 years with continual input from 15 doctors at Savant Care in Los Altos, CA. The EMR is guided by artificial intelligence and features a conversational user interface. 
 
 **Developed by doctors, for doctors**
+
 Developed over three years with continual input from Savant Care’s 15 doctors in Los Altos, CA.
 
 **Fastest on the market**
+
 Doctors are enabled to schedule appointments and edit patient data about ten times faster than with other leading EMR software.
 
 **Virtually free to use**
+
 Savant Care’s EMR has been compared to another service that costs $300 per month. Healthchain will be free for the first year, and cost only 1 health token per month after that. This saves doctors hundreds of dollars per month in costs on EMR software alone.
 
 **Uses IPFS for storage**
+
 The Healthchain EMR uses the decentralized IPFS for storage, eliminating storage costs for Healthchain and its users while maintaining transaction speed.
 
 **Beloved by doctors**
+
 Healthchain’s EMR has been enjoyed for years by the doctors at Savant Care. Many doctors from other organizations have requested that Savant Care make their EMR available for sale -- the calendar function alone was highly requested. Healthchain makes the entire EMR fully available to any doctor, at virtually no cost.
 
 **Screenshots**
