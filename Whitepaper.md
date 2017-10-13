@@ -216,6 +216,57 @@ Advertisements are not allowed on the network. We believe health decisions shoul
 
 2. [https://www.rand.org/randeurope/research/projects/value-of-health-data.html](https://www.rand.org/randeurope/research/projects/value-of-health-data.html)
 
+## Healthchain Software
+
+IPFS
+
+Blockchain
+
+Ethereum smart contracts
+
+PKI - Public-key encryption (PKI) is an encryption method that has never been broken in the 20 years since its inception. Any information encrypted with a public key can only be de-encrypted with a private key. This means the only person who can de-encrypt the data is the patient. It would take a hacker so long to break this encryption that the sun would burn out before they succeeded.
+
+### Medical records
+Healthchain's medical records are currently in pre-alpha development. New users are invited to upload, share, and view their health at http://healthchain.global.
+
+When users visit the Healthchain website, they are prompted to create a password. This password generates two keys: a private key and a public key.
+
+**Private key** 
+* Allows users to view and edit all of their data
+
+**Public key** 
+* Allows users to instantly share their data with new doctors
+* Allows pharmacies to bid on prescriptions, competing to offer users the lowest price
+* Allows researchers to offer users money for access to their anonymous data
+* etc.
+
+**Screenshots**
+
+### EMR
+
+Healthchain's Electronic Medical Record (EMR) software was developed over 3 years with continual input from 15 doctors at Savant Care in Los Altos, CA. The EMR is guided by artificial intelligence and features a conversational user interface. 
+
+**Developed by doctors, for doctors**
+Developed over three years with continual input from Savant Care’s 15 doctors in Los Altos, CA.
+
+**Fastest on the market**
+Doctors are enabled to schedule appointments and edit patient data about ten times faster than with other leading EMR software.
+
+**Virtually free to use**
+Savant Care’s EMR has been compared to another service that costs $300 per month. Healthchain will be free for the first year, and cost only 1 health token per month after that. This saves doctors hundreds of dollars per month in costs on EMR software alone.
+
+**Uses IPFS for storage**
+The Healthchain EMR uses the decentralized IPFS for storage, eliminating storage costs for Healthchain and its users while maintaining transaction speed.
+
+**Beloved by doctors**
+Healthchain’s EMR has been enjoyed for years by the doctors at Savant Care. Many doctors from other organizations have requested that Savant Care make their EMR available for sale -- the calendar function alone was highly requested. Healthchain makes the entire EMR fully available to any doctor, at virtually no cost.
+
+**Screenshots**
+
+### Pharmacy bidding system
+
+### Foundation
+
 ## 6. Health tokens
 
 ### Token functions
