@@ -40,8 +40,7 @@ This is the potential future.
 Healthcare has a multifaceted information problem:
 
 ### Custody
-
-* **Custody** - Health data primarily concerns patients, and patients do not have custody of their own data. Patients cannot easily share their data with new medical service providers or seek a second opinion from a doctor from a different hospital. This introduces new costs to all parties, as it requires patients to pay for new tests, doctors to perform them, administrators to record them, and insurance companies to cover all of the preceding.
+Health data primarily concerns patients, and patients do not have custody of their own data. Patients cannot easily share their data with new medical service providers or seek a second opinion from a doctor from a different hospital. This introduces new costs to all parties, as it requires patients to pay for new tests, doctors to perform them, administrators to record them, and insurance companies to cover all of the preceding.
 
 ### Fragmentation
 No single point of contact exists for all of a patient’s health data. 
@@ -82,7 +81,7 @@ Now that we have the technology we need, we face a different problem: **The gate
 
 A decentralized health network (NOTE:  For an  centralized alternative see ELGA in Austria [<sup>[2]</sup>](https://www.bmgf.gv.at/cms/home/attachments/1/7/2/CH1538/CMS1458292318057/1511_elga_the_electronic_health_record_in_austria.pdf) will allow us to accomplish the following:
 
-* #### Give health data custody to patients -  Patient custody allows the sharing of health data across organizational boundaries, dramatically increasing transparency and efficiency while maintaining privacy. It also gives patients a unified picture of their health data, the opportunity to earn money from the value of their health data, and reduced medication costs through pharmacy bidding.
+* Give health data custody to patients -  Patient custody allows the sharing of health data across organizational boundaries, dramatically increasing transparency and efficiency while maintaining privacy. It also gives patients a unified picture of their health data, the opportunity to earn money from the value of their health data, and reduced medication costs through pharmacy bidding.
 * **Reduce the cost of health insurance** - With all health data stored on a decentralized, tamper-proof database, patients can easily give insurance companies access to their health data and allow them to compete for their choice of insurance policy. This enables lead to peer-to-peer insurance exchanges, where individuals can bid to insure one another.
 * **Lift the burden of database management from doctors** - A new graduate does not need to run a central EHR system. Since the data is now decentralized, she can see the complete medical data of each patient. 
 * **Make healthcare more personal and less corporate** - Without the burden of database management, new doctors can run a more personal private clinic with less administration.
@@ -215,10 +214,7 @@ Advertisements are not allowed on the network. We believe health decisions shoul
 
 ## 6. Health tokens
 
-
 ### Token functions
-
-The functions of health tokens (HLT) are as follows:
 
 * Principal payment unit, internal currency within the Healthchain ecosystem
 * Principal accounting unit for all internal transactions
