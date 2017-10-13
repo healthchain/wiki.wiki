@@ -39,18 +39,28 @@ This is the potential future.
 
 Healthcare has a multifaceted information problem:
 
+### Custody
+
 * **Custody** - Health data primarily concerns patients, and patients do not have custody of their own data. Patients cannot easily share their data with new medical service providers or seek a second opinion from a doctor from a different hospital. This introduces new costs to all parties, as it requires patients to pay for new tests, doctors to perform them, administrators to record them, and insurance companies to cover all of the preceding.
-* **Fragmentation** - No single point of contact exists for all of a patient’s health data. 
-* **Duplication** - Every medical service provider and insurance company maintains its own database.  Much of this data is duplicated, giving rise to an entire industry: claim filing.
-* **Centralization** - Maintaining databases is difficult. To reduce costs, service providers and patients alike are incentivized toward centralization.
--**Medical service providers** (supply side) - A new medical school graduate wants to run her own practice, but she has no experience maintaining complex health databases, so she joins a large hospital.
--**Patients** (demand side) - You already see a doctor at Stanford Hospital for your knee, but you want to see a new doctor for your back. For no reason other than that Stanford’s central EPIC healthcare database already holds your data, you decide to find a new doctor at Stanford.
+
+### Fragmentation
+No single point of contact exists for all of a patient’s health data. 
+
+### Duplication 
+Every medical service provider and insurance company maintains its own database.  Much of this data is duplicated, giving rise to an entire industry: claim filing.
+
+### Centralization
+Maintaining databases is difficult. To reduce costs, service providers and patients alike are incentivized toward centralization.
+* **Medical service providers** (supply side) - A new medical school graduate wants to run her own practice, but she has no experience maintaining complex health databases, so she joins a large hospital.
+* **Patients** (demand side) - You already see a doctor at Stanford Hospital for your knee, but you want to see a new doctor for your back. For no reason other than that Stanford’s central EPIC healthcare database already holds your data, you decide to find a new doctor at Stanford.
 These supply-side and demand-side centralization forces result in the unnatural growth of medical organizations, making healthcare more corporate and less personal.
-* **Isolation** - Health care data is isolated by the boundaries of the organization in which it is stored. Thus, researchers only have access to partial data for each patient.
+
+### Isolation
+Health care data is isolated by the boundaries of the organization in which it is stored. Thus, researchers only have access to partial data for each patient.
 
 This "information problem" leads to another problem: 
 
-**Increased administrative costs**
+### Increased administrative costs
 
 Administrative costs are skyrocketing as a percentage of total healthcare costs.
 
@@ -65,6 +75,8 @@ Now that we have the technology we need, we face a different problem: **The gate
 "Middlemen" like PBMs, as well as the administrative overhead required to maintain fragmented data, result in increased healthcare costs for the consumer.
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_4.png)
+
+## The solution
 
 ### 3. Why decentralization
 
@@ -201,36 +213,8 @@ Advertisements are not allowed on the network. We believe health decisions shoul
 
 2. [https://www.rand.org/randeurope/research/projects/value-of-health-data.html](https://www.rand.org/randeurope/research/projects/value-of-health-data.html)
 
-## 6. The value of health tokens
+## 6. Health tokens
 
-## 7. The Healthchain Foundation
-
-We cannot possibly anticipate all of the needs and market structures that will shape the healthcare industry of the future.
-
-Therefore, we are establishing the Healthchain Foundation, which will use health tokens to incentivize market participants. The Foundation will also use tokens to fund software development, pay for storage on the Filecoin network, and cover other maintenance needs.
-
-The Healthchain foundation will also be responsible for projects like the following:
-
-* Raising required capital
-
-* Academic research through grants 
-
-* Community-building
-
-### Foundation governance
-
-The Healthchain Foundation is run through an Ethereum smart contract system. Any token holder can make a proposal in the form of an Ethereum transaction to send Ether or to execute a contract, and other token holders can vote for or against the proposal. We chose this structure because we believe the network will collectively have more intelligence than any committee.
-
-Once tokens are created, the only way they can leave the Healthchain Foundation is via a successful voting contract. This protects token holders from theft and misappropriation of funds.
-
-**Requirements for proposals**
-
-* Minimum quorum for proposals: 10% of total tokens - This is the minimum amount of votes a proposal needs before it can be executed.
-* Minutes for debate: 30 days - This is the minimum amount of time that must pass before a proposal can be executed.
-* Margin of votes for majority: Over 50% of the votes
-* Token holders can delegate their voting rights to other token holders on the network.
-
-## Token Sale
 
 ### Token functions
 
@@ -272,6 +256,33 @@ https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRi
 * 80% of tokens are given to the Healthchain Foundation.
 
 * 20% of tokens are given to Healthchain founders for incubating the idea of Healthchain and getting a perpetual license to their technology of health modeling language, EMR, patient portal, HL7 engine and pharmacy network integration. 6 year linear vesting schedule. For research, engineering, license to SC EMR. **[This needs to be re-worded]**
+
+## 7. The Healthchain Foundation
+
+We cannot possibly anticipate all of the needs and market structures that will shape the healthcare industry of the future.
+
+Therefore, we are establishing the Healthchain Foundation, which will use health tokens to incentivize market participants. The Foundation will also use tokens to fund software development, pay for storage on the Filecoin network, and cover other maintenance needs.
+
+The Healthchain foundation will also be responsible for projects like the following:
+
+* Raising required capital
+
+* Academic research through grants 
+
+* Community-building
+
+### Foundation governance
+
+The Healthchain Foundation is run through an Ethereum smart contract system. Any token holder can make a proposal in the form of an Ethereum transaction to send Ether or to execute a contract, and other token holders can vote for or against the proposal. We chose this structure because we believe the network will collectively have more intelligence than any committee.
+
+Once tokens are created, the only way they can leave the Healthchain Foundation is via a successful voting contract. This protects token holders from theft and misappropriation of funds.
+
+**Requirements for proposals**
+
+* Minimum quorum for proposals: 10% of total tokens - This is the minimum amount of votes a proposal needs before it can be executed.
+* Minutes for debate: 30 days - This is the minimum amount of time that must pass before a proposal can be executed.
+* Margin of votes for majority: Over 50% of the votes
+* Token holders can delegate their voting rights to other token holders on the network.
 
 ## 9. Team
 
