@@ -98,16 +98,6 @@ Tokenization enables the following:
 * **Reinforcement of health-positive behavior** - Tokens allow Healthchain to autonomously reward desired behaviors in order to mitigate prescription non-compliance and lifestyle diseases, each of which is responsible for a significant portion of healthcare costs. 
 * **Autonomous governance** - Tokens not sold are held by the Healthchain Foundation, which allows token holders to submit and vote on smart-contract proposals for fund allocation.
 
-### Token functions
-
-- Serve as principal unit of currency within the Healthchain ecosystem
-- Incentivize early adopters and entrenched market participants
-- Reward patients for positive lifestyle behavior and prescription compliance
-- Enable pharmacies to bid to fill patient prescriptions
-- Enable researchers to pay patients to share data anonymously
-- Enable users to submit proposals to Healthchain Foundation to determine allocation of funds
-- Enable users to vote on proposals to the Healthchain Foundation
-
 ## 5. The Healthchain network - Use cases and benefits
 
 ### Patients
@@ -268,6 +258,15 @@ Token holders **do NOT:**
 * Number of tokens for sale: 120 million
 * 1.1 billion remaining tokens will be held by the Healthchain Foundation
 
+### Token sale model
+
+A proposal was made to the foundation to sell 120 million tokens. Price per token  = CEILING(HLT sold in M/8)*0.25. This proposal passed.
+
+![image alt text](
+https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=1272308993&format=image)
+
+![image alt text](https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=591540247&format=image)
+
 ### Token allocation
 
 * 80% of tokens are given to the Healthchain Foundation.
@@ -350,11 +349,11 @@ In 2012, Vikas co-founded Savant Care with Dr. Savant and Dr. Parikh. In his dua
 
 * Linux, AWS, Mysql, Nginx (Advanced)
 
-## 10. Why HealthChain is the best blockchain solution for healthcare
+## Competition
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_5.png)
 
-## 11. What are the release phases?
+## Release phases
 
 ### Patient custody of healthcare data.
 
@@ -393,22 +392,6 @@ Delivered over the ipfs network to interact with this data. Private practices wi
 ### How will you overcome the UX of PKI?
 
 Users will log into the system with a password. This will generate a private key on the fly. The key will be stored only on the client side and will not be sent to the server.  (NOTE:  http://wwwtyro.github.io/cryptico/ )
-
-## 12. What success looks like
-
-When my patient says, "Send my prescription to healthchain"
-
-When my patient tells me, "You can get my medical history on healthchain"
-
-When I can get my patient’s previous test results on healthchain instead of ordering new tests
-
-When I get a flier in the mail offering me lower health insurance rates
-
-When my next prescription is being filled by a pharmacy in the town next door, because they bid for the lowest cost with next-day delivery 
-
-When I earn $100 this year from offering my de-identified health data to medical researchers
-
-When I can find 1000 patients with matching criteria for my study on "melatonin usage in delirium" instantly, instead of waiting for 6+ months
 
 ## 13. Will the token sale be open to US investors?
 
@@ -494,13 +477,6 @@ React/angualrjs
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_5.jpg)
 
 
-## 17. What will be the model of initial token sale?
-
-A proposal was made to the foundation to sell 120 million tokens. Price per token  = CEILING(HLT sold in M/8)*0.25. This proposal passed.
-![image alt text](
-https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=1272308993&format=image)
-
-![image alt text](https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=591540247&format=image)
 
 ## 18. How will the health tokens be used?
 
