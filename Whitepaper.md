@@ -86,42 +86,55 @@ Healthchain's public key encryption ensures that nobody can read patient data ex
 A decentralized health network will allow us to accomplish the following:
 
 ### Give health data custody to patients
+
 Patient custody allows the sharing of health data across organizational boundaries, dramatically increasing transparency and efficiency while maintaining privacy. It also gives patients a unified picture of their health data, the opportunity to earn money from the value of their health data, and reduced medication costs through pharmacy bidding.
 
 ### Reduce the cost of health insurance
+
 With all health data stored on a decentralized, tamper-proof database, patients can easily give insurance companies access to their health data and allow them to compete for their choice of insurance policy. This enables lead to peer-to-peer insurance exchanges, where individuals can bid to insure one another.
 
 ### Lift the burden of database management from doctors
+
 A new graduate does not need to run a central EHR system. Since the data is now decentralized, she can see the complete medical data of each patient. 
 
 ### Make healthcare more personal and less corporate
+
 Without the burden of database management, new doctors can run a more personal private clinic with less administration.
 
 ###Reduce cost of medications
+
 Once your prescription is on Healthchain, pharmacies compete to offer you the best price for your medications, which are then shipped to your door. Lack of patient custody is the only obstacle to this reality.
 
 ###Prevent insurance fraud
+
 When health data is stored in a blockchain database, a clinic is able to bill two patients from two different insurance companies seeing the same provider at the same time.
 
 ###Enable better, faster research
+
 A researcher from Stanford can pay health tokens to every cancer patient who makes available their medical records for a new study. The patients interested can simply add the public key of Stanford University, and their medical data immediately becomes available to the researcher.
 
 ###Enable better diagnosis
+
 With Healthchain, patients can seek a second opinion by adding the public key of another doctor to their health records.
 
 ###Improve treatment accuracy
+
 By keeping all patient data in the same place, doctors have access to graphs and long-term patterns in health data, such as allergies and medications, that will improve their ability to treat patients appropriately. 
 
 ### Enable better lab integration
+
 Labs often refuse to integrate with small private practices. With Healthchain, health data will be decentralized and standardized, making integration easy.
 
 ###Improve infrastructure
+
 Developing economies can avoid the infrastructure problems and inefficiencies created by more advanced economies before blockchain technology became available.
 
-###Enable community around diseases
+### Enable community around diseases
+
 Patients become able to participate in a community of others with similar health profiles.
 
-###Ensure immutability of data
+### Ensure immutability of data
+
 Records that prevent fraud, like revocation lists for patient prescriptions, can be secured using blockchain technology.
 
 ## 4. Tokenization
@@ -139,16 +152,16 @@ The average retail pharmacy’s profit margin is around 12%, as most profit is c
 ### Incentives for early adopters
 Tokenization allows Healthchain to reward early adopters who join the network and make it valuable for other market participants.
 
-###Fair and transparent accounting
+### Fair and transparent accounting
 An accounting system that reflects each person's contribution is essential for inspiring participation in the Healthchain community.
 
-###Value exchange in the market
+### Value exchange in the market
 Healthchain creates a market with patients in control of their data on the supply side and researchers who want access to the data on the demand side. 
 
-###Reinforcement of health-positive behavior
+### Reinforcement of health-positive behavior
 Tokens allow Healthchain to autonomously reward desired behaviors in order to mitigate prescription non-compliance and lifestyle diseases, each of which is responsible for a significant portion of healthcare costs. 
 
-###Autonomous governance
+### Autonomous governance
 Tokens not sold are held by the Healthchain Foundation, which allows token holders to submit and vote on smart-contract proposals for fund allocation.
 
 ## 5. The Healthchain network - Use cases and benefits
