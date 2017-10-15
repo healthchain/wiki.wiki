@@ -1,6 +1,6 @@
 ### <img src="https://www.healthchain.global/foundation/icon.png" width="20"> A next-generation healthcare network
 
-A large portion of healthcare costs are unnecessary. They are caused by the wasteful management of patient data and perpetuated by industries that now benefit from this wastefulness. For e.g. in the US there is 10 admin for every 1 doctor.  [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
+A significant portion of healthcare costs are unnecessary. ​They are caused by wasteful management of patient health data, and perpetuated by industries that capitalize on this wastefulness. The United States' 10-to-1 ratio of administrators to doctors tells the whole story. [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
 Healthchain was born of two professionals from Stanford: a psychiatrist and a software engineer. We realized two important things:
 
@@ -35,16 +35,16 @@ This is the potential future.
  * [18. How will the health tokens be used?](#18-how-will-the-health-tokens-be-used)
  * [19. Notes, References and Further Reading](#19-notes-references-and-further-reading)
 
-## 1. Core problem
+## 1. Core problems
 
 ### Custody
-Health data primarily concerns patients, and patients do not have custody of their own data. Patients cannot easily share their data with new medical service providers or seek a second opinion from a doctor from a different hospital. This introduces new costs to all parties, as it requires patients to pay for new tests, doctors to perform them, administrators to record them, and insurance companies to cover all of the preceding.
+Health data is of primary concern to patients, and patients do not have custody of their own health data. They cannot easily share their data with new medical service providers or seek a second opinion from a doctor from a different hospital. This introduces new costs to all parties, as it requires patients to pay for new tests, doctors to perform them, administrators to record them, and insurance companies to cover all of the preceding.
 
 ### Fragmentation
 No single point of contact exists for all of a patient’s health data. 
 
 ### Incentives
-Most medical service providers get paid for service. There is an incentive to provider more services and not to keep the patient healthy.
+Most medical service providers (MSPs) are paid to provide health services -- visits, tests, treatments, surgeries, and hospital stays, for example. Inevitably, this creates a conflict of interest between MSP revenue and the long-term healing of patients. A healthier population requires fewer health services, which reduces demand. Pharmaceutical companies face this same conflict -- a pill that costs $100 million to develop and cures a disease in one dose would be a victory for humanity, but a calamity for the company.
 
 ## 2. Symptoms due to above problems
 
@@ -80,7 +80,9 @@ Now that we have the technology we need, we face a different problem: **The gate
 
 A core question we need to answer is why do we need decentralization. We know that decentralized  systems run slower and are more expensive to develop and run than centralized systems. For an  centralized alternative see ELGA in Austria [<sup>[2]</sup>](https://www.bmgf.gv.at/cms/home/attachments/1/7/2/CH1538/CMS1458292318057/1511_elga_the_electronic_health_record_in_austria.pdf) 
 
-Microsoft health vault and google health have tried creating centralized health data custody systems. But patients find it very hard to trust central systems with their health data. Since diseases can be used to deny jobs, raise insurance etc. Health data being data mined and used for advertisements seems too invasive.
+Microsoft Health Vault, Google Health, and others have tried creating centralized health data custody systems, patients are reluctant to trust centralized systems with their health data, and with good reason: Diseases can be used as reasons to deny jobs, or to raise insurance premiums. Centralized databases are also data-mined and used to create targeted advertising. Occasionally one encounters news stories about a teenage girl whose parents discovered she was pregnant when they saw ads for diapers on her Facebook feed. Such invasive uses of health data have the potential to disrupt lives.
+
+Healthchain's public key encryption ensures that nobody can read patient data except for the patient and the people he/she designates. Not even Healthchain's software team could access patient data.
 
 A decentralized health network will allow us to accomplish the following:
 
