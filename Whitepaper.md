@@ -34,7 +34,7 @@ This is only the beginning, and it begins now.
  * [18. How will the health tokens be used?](#18-how-will-the-health-tokens-be-used)
  * [19. Notes, References and Further Reading](#19-notes-references-and-further-reading)
 
-## 1. Core problems
+## 1. The core problem - causes
 
 ### Custody
 Health data is of primary concern to patients, and patients do not have custody of their own health data. They cannot easily share their data with new medical service providers or seek a second opinion from a doctor from a different hospital. This introduces new costs to all parties, as it requires patients to pay for new tests, doctors to perform them, administrators to record them, and insurance companies to cover all of the preceding.
@@ -45,7 +45,7 @@ No single point of contact exists for all of a patient’s health data.
 ### Incentives
 Most medical service providers (MSPs) are paid to provide health services -- visits, tests, treatments, surgeries, and hospital stays, for example. Inevitably, this creates a conflict of interest between MSP revenue and the long-term healing of patients. A healthier population requires fewer health services, which reduces demand. Pharmaceutical companies face this same conflict -- a pill that costs $100 million to develop and cures a disease in one dose would be a victory for humanity, but a calamity for the company.
 
-## 2. Symptoms due to above problems
+## 2. The core problem - effects
 
 ### Duplication 
 Every medical service provider and insurance company maintains its own database.  Much of this data is duplicated, giving rise to an entire industry: claim filing.
