@@ -101,23 +101,23 @@ A new graduate does not need to run a central EHR system. Since the data is now 
 
 Without the burden of database management, new doctors can run a more personal private clinic with less administration.
 
-###Reduce cost of medications
+### Reduce cost of medications
 
 Once your prescription is on Healthchain, pharmacies compete to offer you the best price for your medications, which are then shipped to your door. Lack of patient custody is the only obstacle to this reality.
 
-###Prevent insurance fraud
+### Prevent insurance fraud
 
 When health data is stored in a blockchain database, a clinic is able to bill two patients from two different insurance companies seeing the same provider at the same time.
 
-###Enable better, faster research
+### Enable better, faster research
 
 A researcher from Stanford can pay health tokens to every cancer patient who makes available their medical records for a new study. The patients interested can simply add the public key of Stanford University, and their medical data immediately becomes available to the researcher.
 
-###Enable better diagnosis
+### Enable better diagnosis
 
 With Healthchain, patients can seek a second opinion by adding the public key of another doctor to their health records.
 
-###Improve treatment accuracy
+### Improve treatment accuracy
 
 By keeping all patient data in the same place, doctors have access to graphs and long-term patterns in health data, such as allergies and medications, that will improve their ability to treat patients appropriately. 
 
@@ -125,7 +125,7 @@ By keeping all patient data in the same place, doctors have access to graphs and
 
 Labs often refuse to integrate with small private practices. With Healthchain, health data will be decentralized and standardized, making integration easy.
 
-###Improve infrastructure
+### Improve infrastructure
 
 Developing economies can avoid the infrastructure problems and inefficiencies created by more advanced economies before blockchain technology became available.
 
