@@ -8,10 +8,9 @@ Healthchain was born of two professionals from Stanford: a psychiatrist and a so
 
 2. They cannot be circumvented even by founding our own company (we tried).
 
-Imagine a world where your health data lives on your cell phone. You will share this data with each new doctor you visit, avoiding repeated tests. Pharmacies will bid on your prescriptions, competing to offer you the lowest prices. Researchers will offer you money for your data, de-identified from your name, for use in their research.
+Healthchain enables you to carry your health data on your cell phone. You can share this data with any new doctor, as easily as sending an email, and avoid repeating diagnostic tests -- even in a foreign country. Upload prescriptions to Healthchain, and let pharmacies bid to fill your prescriptions at the lowest price. Make passive income when researchers offer you money to share your health data anonymously.
 
-This is the potential future.
-
+This is only the beginning, and it begins now.
 
 ### Table of Contents
 
