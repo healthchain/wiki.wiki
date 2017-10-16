@@ -43,7 +43,10 @@ Health data is of primary concern to patients, and patients do not have custody 
 No single point of contact exists for all of a patient’s health data. 
 
 ### Incentives
-Most medical service providers (MSPs) are paid to provide health services -- visits, tests, treatments, surgeries, and hospital stays, for example. Inevitably, this creates a conflict of interest between MSP revenue and the long-term healing of patients. A healthier population requires fewer health services, which reduces demand. Pharmaceutical companies face this same conflict -- a pill that costs $100 million to develop and cures a disease in one dose would be a victory for humanity, but a calamity for the company.
+
+"The fundamental driver of most behavior in healthcare is the reimbursement scheme," writes Dave Chase, former head of Microsoft Health.
+
+Most medical service providers (MSPs) are paid to provide health services, establishing a strange conflict of interest between provider revenue and long-term, society-wide patient healing. A healthier population requires fewer health services. Pharmaceutical companies face this same conflict -- a pill that costs $100 million to develop and cures a disease in one dose might be a victory for humanity, but a calamity for the company that creates it.
 
 ## 2. The core problem - effects
 
