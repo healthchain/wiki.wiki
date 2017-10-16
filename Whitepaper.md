@@ -42,11 +42,15 @@ Health data is of primary concern to patients, and patients do not have custody 
 ### Fragmentation
 No single point of contact exists for all of a patient’s health data. 
 
+It may seem commonplace to us now, but it is somewhat astounding that in an industry dedicated to improving patient health, the refusal to share information in pursuit of that purpose runs to the core business model of most medical service providers and insurance companies. Rather than working together to fulfill and minimize the necessity of healthcare, market participants compete to obstruct one another's competence by controlling information.
+
 ### Incentives
 
 "The fundamental driver of most behavior in healthcare is the reimbursement scheme," writes Dave Chase, former head of Microsoft Health.
 
 Most medical service providers (MSPs) are paid to provide health services, establishing a strange conflict of interest between provider revenue and long-term, society-wide patient healing. A healthier population requires fewer health services. Pharmaceutical companies face this same conflict -- a pill that costs $100 million to develop and cures a disease in one dose might be a victory for humanity, but a calamity for the company that creates it.
+
+Healthchain can succeed where others have failed because it anticipates incentive structures and the need to rearrange and circumvent them. This reduces overhead costs for various market participants, making plain the business case for adoption. Where incentive structures may currently reward delays, repetitions, and other outcomes that don't best benefit the patient, Healthchain provides a platform to create new incentive structures that align with the true goals of healthcare.
 
 ## 2. The core problem - effects
 
@@ -68,7 +72,7 @@ Administrative costs are skyrocketing as a percentage of total healthcare costs.
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_2.png)
 
-These problems developed because we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper (NOTE:  https://bitcoin.org/bitcoin.pdf ) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
+These problems developed because we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper[<sup>[a]</sup](https://bitcoin.org/bitcoin.pdf) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
 
 Now that we have the technology we need, we face a different problem: **The gatekeepers of today’s data have no incentive to innovate.** For example, pharmacy benefit managers (PBMs) profit from the fragmentation of data by negotiating between insurance companies, pharmacies, and drug manufacturers:
 
@@ -80,13 +84,13 @@ Now that we have the technology we need, we face a different problem: **The gate
 
 ## 3. Benefits of decentralization
 
-A core question we need to answer is why do we need decentralization. We know that decentralized  systems run slower and are more expensive to develop and run than centralized systems. For an  centralized alternative see ELGA in Austria [<sup>[2]</sup>](https://www.bmgf.gv.at/cms/home/attachments/1/7/2/CH1538/CMS1458292318057/1511_elga_the_electronic_health_record_in_austria.pdf) 
+A core question we face is, "Why do we need decentralization?" Decentralized systems run slower and cost more to develop and maintain than centralized systems.  
 
-Microsoft Health Vault, Google Health, and others have tried creating centralized health data custody systems, patients are reluctant to trust centralized systems with their health data, and with good reason: Diseases can be used as reasons to deny jobs, or to raise insurance premiums. Centralized databases are also subject to data mining and being used to create targeted advertising. Google, for example, has occasionally broken privacy laws by using health-related search data for targeting ads.[<sup>[3]</sup>](https://beta.theglobeandmail.com/technology/tech-news/google-broke-canadas-privacy-laws-with-targeted-ads-regulator-says/article16343346/?ref=http://www.theglobeandmail.com&) Invasive uses of health data have the potential to disrupt lives.
+Microsoft Health Vault, Google Health, and others have tried creating centralized health data custody systems. But patients are reluctant to trust centralized systems with their health data, and with good reason: Diseases can be used as reasons to deny jobs, or to raise insurance premiums. Centralized databases are also subject to data mining and usage in targeted advertising. Google, for example, has occasionally broken privacy laws by using health-related search data for targeting ads.[<sup>[3]</sup>](https://beta.theglobeandmail.com/technology/tech-news/google-broke-canadas-privacy-laws-with-targeted-ads-regulator-says/article16343346/?ref=http://www.theglobeandmail.com&) Invasive uses of health data have the potential to disrupt lives.
 
-Healthchain's public key encryption ensures that nobody can read patient data except for the patient and the people he/she designates. Not even Healthchain's software team could access patient data.
+Healthchain's public key encryption ensures that nobody can read patient data except for the patient and the people he/she designates. Not even Healthchain's software team could access patient data or use it for any purpose without patient consent.
 
-A decentralized health network will allow us to accomplish the following:
+A decentralized health network also allows us to accomplish the following:
 
 ### Give health data custody to patients
 
@@ -140,13 +144,15 @@ Patients become able to participate in a community of others with similar health
 
 Records that prevent fraud, like revocation lists for patient prescriptions, can be secured using blockchain technology.
 
+Note: For a centralized example, see ELGA in Austria [<sup>[2]</sup>](https://www.bmgf.gv.at/cms/home/attachments/1/7/2/CH1538/CMS1458292318057/1511_elga_the_electronic_health_record_in_austria.pdf).
+
 ## 4. Tokenization
 
-By offering tokens that carry real value, Healthchain participants can "defibrillate" the healthcare industry out of inertia by creating marketplaces where none had existed before. This allows Healthchain to offer nearly all market participants an opportunity to profit, rather than as an obstacle to it.
+By issuing health tokens as the unit of accounting for internal transactions, Healthchain participants can "defibrillate" the healthcare industry by creating marketplaces where none had existed before. This allows Healthchain to offer current market participants opportunities to profit.
 
 Tokenization enables the following:
 
-### Create network effects
+### Network effects
 The value of health tokens is backed by the business they create: protocol development, and the exchange of data between healthchain entities.
 
 ### Savings for pharmacies
