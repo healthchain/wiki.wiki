@@ -77,11 +77,16 @@ Administrative costs are skyrocketing as a percentage of total healthcare costs.
 
 These problems developed because we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper[<sup>[a]</sup](https://bitcoin.org/bitcoin.pdf) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
 
-Now that we have the technology we need, we face a different problem: **The gatekeepers of today’s data have no incentive to innovate.** For example, pharmacy benefit managers (PBMs) profit from the fragmentation of data by negotiating between insurance companies, pharmacies, and drug manufacturers:
+Now that we have the technology we need, we face a different problem: **The gatekeepers of today’s data have no incentive to innovate.** For example, pharmacy benefit managers (PBMs) profit from the fragmentation of data by coordinating between insurance companies, pharmacies, and drug manufacturers:
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_3.png)
 
-"Middlemen" like PBMs, as well as the administrative overhead required to maintain fragmented data, result in increased healthcare costs for the consumer.
+While PBMs may seem well-positioned to bring savings to customers, their lack of transparency often results in profiteering at cost to the consumer. According to a report by the National Community Pharmacists Organization[<sup>b</sup>](http://www.pbmwatch.com/uploads/8/2/7/8/8278205/ncpa_pbm_practices_that_drive_up_costs.pptx), PBMs often increase consumer health costs in the following ways: 
+
+* Classifying certain generic drugs as brand drugs and charging brand prices
+* Promoting drugs based on the rebate the PBM obtains, not on the consumer's best interest. Sometimes PBMs will even switch patients' prescriptions without the knowledge of the patient, just so that the PBM can receive the rebate!
+* Utilizing spread pricing[<sup>c</sup>](http://www.ncpanet.org/index.php/spread-pricing) by charging health plans more than they reimburse pharmacies, and pocketing the difference.
+* Using abusive audit practices and penalizing pharmacies for minor, typographical errors on claims, forcing them to forego reimbursement due to small errors that posed no consequence to the claim
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_4.png)
 
