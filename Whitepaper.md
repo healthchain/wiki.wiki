@@ -412,6 +412,16 @@ Once tokens are created, the only way they can leave the Healthchain Foundation 
 * Margin of votes for majority: Over 50% of the votes
 * Token holders can delegate their voting rights to other token holders on the network.
 
+### Foundation goals
+
+**Incentive engineering**
+
+One of the primary goals of the Healthchain Foundation is to rearrange the incentive structures of industries whose profitability will wane in concordance with Healthchain's adoption. For example, PBMs are a trillion-dollar industry, and we cannot expect them to go quietly into the good night. Some ideas for a new incentive structure include the following:
+
+- Giving PBMs health tokens to purchase mining rigs to maintain the Healthchain network
+
+The Healthchain network is invited to participate in finding the most satisfying solution, perhaps even in discussion with PBM industry representatives, through the Healthchain Foundation and its proposal system.
+
 ## 9. Team
 
 Our team previously founded Savant Care, an outpatient psychiatry practice in Palo Alto that also conducts research and development of machine learning algorithms, neural networks, and artificial intelligence for use in tracking and predicting mental health issues. We also created a complete Electronic Medical Record (EMR) software that features a conversational UI.
