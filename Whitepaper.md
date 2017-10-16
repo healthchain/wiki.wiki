@@ -156,7 +156,7 @@ Note: For a centralized example, see ELGA in Austria [<sup>[2]</sup>](https://ww
 
 ## 4. Tokenization
 
-By issuing health tokens as the unit of accounting for internal transactions, Healthchain participants can "defibrillate" the healthcare industry by creating marketplaces where none had existed before. This allows Healthchain to offer current market participants opportunities to profit.
+By issuing health tokens as the unit of accounting for internal transactions, Healthchain participants can "defibrillate" the healthcare industry out of inertia by creating new, efficient marketplaces where none had existed before. This allows Healthchain to offer current market participants opportunities to profit and to transform incentive structures industry-wide.
 
 Tokenization enables the following:
 
