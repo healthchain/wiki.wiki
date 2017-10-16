@@ -42,25 +42,28 @@ Health data is of primary concern to patients, and patients do not have custody 
 ### Fragmentation
 No single point of contact exists for all of a patient’s health data. 
 
-It may seem commonplace to us now, but it is somewhat astounding that in an industry dedicated to improving patient health, the refusal to share information in pursuit of that purpose runs to the core business model of most medical service providers and insurance companies. Rather than working together to fulfill and minimize the necessity of healthcare, market participants compete to obstruct one another's competence by controlling information.
+It may seem commonplace now, but this remains somewhat astounding: Within an industry dedicated to improving patient health, the refusal to share information in pursuit of that purpose runs to the core business model of most medical service providers and insurance companies. Rather than working together to fulfill and minimize the necessity of healthcare, market participants compete to obstruct one another's competence by controlling information.
 
 ### Incentives
 
 "The fundamental driver of most behavior in healthcare is the reimbursement scheme," writes Dave Chase, former head of Microsoft Health.
 
-Most medical service providers (MSPs) are paid to provide health services, establishing a strange conflict of interest between provider revenue and long-term, society-wide patient healing. A healthier population requires fewer health services. Pharmaceutical companies face this same conflict -- a pill that costs $100 million to develop and cures a disease in one dose might be a victory for humanity, but a calamity for the company that creates it.
+While we might prefer to live in a world where everyone acts in harmony to fulfill a common goal like healthcare, the reality is we all need dinner on the table and a place to sleep and charge our cars. Thus, behavior patterns follow incentive patterns, no matter how absurd or counter-productive they may become through history, lack of technology, habit, and policy. 
 
-Healthchain can succeed where others have failed because it anticipates incentive structures and the need to rearrange and circumvent them. This reduces overhead costs for various market participants, making plain the business case for adoption. Where incentive structures may currently reward delays, repetitions, and other outcomes that don't best benefit the patient, Healthchain provides a platform to create new incentive structures that align with the true goals of healthcare.
+For example, most medical service providers (MSPs) are paid to provide health services, establishing a strange conflict of interest between provider revenue and long-term, society-wide healing. A healthier population requires fewer health services. Pharmaceutical companies face the same conflict -- a pill that costs $100 million to develop and cures disease in a single dose might be a human victory, but a stockholder calamity.
+
+Healthchain anticipates incentive structures and provides a platform to create new ones that align with the true goals of healthcare. This reduces overhead costs for various market participants, making plain the business case for adoption. Where incentive structures may currently reward delays, repetitions, and other outcomes that don't best benefit the patient, Healthchain satisfies the need to rearrange and circumvent them. 
 
 ## 2. The core problem - effects
 
 ### Duplication 
-Every medical service provider and insurance company maintains its own database.  Much of this data is duplicated, giving rise to an entire industry: claim filing.
+Every medical service provider and insurance company maintains its own database. Much of this data is duplicated, giving rise to the claim-filing industry.
 
 ### Centralization
-Maintaining databases is difficult. To reduce costs, service providers and patients alike are incentivized toward centralization.
+Maintaining databases is difficult. To reduce costs, both supply- and demand-side market participants are incentivized toward centralization:
 * **Medical service providers** (supply side) - A new medical school graduate wants to run her own practice, but she has no experience maintaining complex health databases, so she joins a large hospital.
-* **Patients** (demand side) - You already see a doctor at Stanford Hospital for your knee, but you want to see a new doctor for your back. For no reason other than that Stanford’s central EPIC healthcare database already holds your data, you decide to find a new doctor at Stanford.
+* **Patients** (demand side) - Bob already sees a doctor at Stanford Hospital for his knee, but he wants to see a new doctor for his back. For no reason other than that Stanford’s central EPIC healthcare database already holds Bob's data, he  decides to find a new doctor at Stanford.
+
 These supply-side and demand-side centralization forces result in the unnatural growth of medical organizations, making healthcare more corporate and less personal.
 
 ### Isolation
