@@ -1,6 +1,6 @@
 ### <img src="https://www.healthchain.global/foundation/icon.png" width="20"> A next-generation healthcare network
 
-A significant portion of healthcare costs are unnecessary. ​They are caused by wasteful management of patient health data, and perpetuated by industries that capitalize on this wastefulness. The United States' 10-to-1 ratio of administrators to doctors tells the whole story. [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
+A significant portion of healthcare costs are unnecessary. They are caused by wasteful management of patient health data, and perpetuated by industries that capitalize on this wastefulness. The United States' 10-to-1 ratio of administrators to doctors tells the whole story. [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
 Healthchain was born of two professionals from Stanford: a psychiatrist and a software engineer. We realized two important things:
 
@@ -504,23 +504,36 @@ In 2012, Vikas co-founded Savant Care with Dr. Savant and Dr. Parikh. In his dua
 
 ## Release phases
 
-### Patient custody of healthcare data.
+### Fleming release
 
-Log into website. Fax to health care provider. They fax back the health care data in the data interchange format agreed by the industry.  (NOTE:  https://en.wikipedia.org/wiki/Fast_Healthcare_Interoperability_Resources )
+HLT can be used to pay for appointments. This is the first release since this does not require permission from the existing centralized ecosystem players. Also since this removes the current inefficiencies of the centralized ecosystem the patients can get an almost 50% discount on medical expenses. For e.g. a therapist appointment will cost 50 HLTs though in the centralized ecosystem it costs $150. A psychiatrist appointment will cost 90HLTs though in the centralized ecosystem it costs $150.
+
+### Festinger release
+
+HLT can be used by pharmacists to bid on prescriptions. Prescriptions are non-diffrentiated good. Aspirin is the same aspirin if I buy from Walgreen, CVS, Walmart or Costco. Then why does it cost different at different vendors and why does the supply chain take 40% of the value. By removing the inefficiencies of the current centralized ecosystem we can bring down the supply chain overhead to approx 2%.
+
+### Curie Release
+
+EMR vendors can connect to HCF and send and receive medical data. (NOTE:  https://en.wikipedia.org/wiki/Fast_Healthcare_Interoperability_Resources ). At this time the EMR vendors treat your health data that you own and have the legal right to it as their own proprietary resource. We have tried opening connecting to existing EMR vendors and they show no interest. Rather they find frivolous reasons to not connect with us. This is the 3rd release since by this time enough patients will want their data that they will start to see doctors in the health chain network. This will force the other doctors to ask their EMR vendors to create connections with the HCF. Since doctors and hospitals are the customers of the EMR vendors only a demand from them will make the current ecosystem of EMR vendors change their ways.
+
+### Hippocrates Release
+
+Researchers can buy validated anonymized data using HLT's. This is the 4th release since data can be validated only when EMR connections are in place. Since a Dr. at Stanford uses EPIC and it is in EPIC that the EKG resides. Stanford will create pressure on EPIC to create the connection to send this data to HCF.
+
+===================== Draft ===========================
+### Patient custody of healthcare data.
 
 Five benefits:
 
 1. Now you can take this data when you go to a new health care provider. Or you can enter the provider's health care details and we will send the data to them.
 
-2. You can either pro-bono or for value give access to de-identified data to medical researchers.
+2. Easy availability of data will enable easily getting 2nd opinion.
 
-3. Easy availability of data will enable easily getting 2nd opinion.
+3. Not be forced to stick to one institution and can easily switch healthcare providers. Or go to a different specialist. Not be stuck to a medical institution because your medical record is there.
 
-4. Not be forced to stick to one institution and can easily switch healthcare providers. Or go to a different specialist. Not be stuck to a medical institution because your medical record is there.
+4. You can make Insurance companies bid on insuring you. Now they can look at your data and give you insurance quotes.
 
-5. You can make Insurance companies bid on insuring you. Now they can look at your data and give you insurance quotes.
-
-### Life style disease behavior modification
+### Lifestyle disease behavior modification
 
 Connect blockchain to health monitoring devices and give health tokens for positive behavior.
 
@@ -541,6 +554,9 @@ Delivered over the ipfs network to interact with this data. Private practices wi
 ### How will you overcome the UX of PKI?
 
 Users will log into the system with a password. This will generate a private key on the fly. The key will be stored only on the client side and will not be sent to the server.  (NOTE:  http://wwwtyro.github.io/cryptico/ )
+
+================== End draft =======================
+
 
 ## 13. Will the token sale be open to US investors?
 
