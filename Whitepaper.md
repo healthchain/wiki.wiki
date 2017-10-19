@@ -504,20 +504,16 @@ In 2012, Vikas co-founded Savant Care with Dr. Savant and Dr. Parikh. In his dua
 
 ## Release phases
 
-### Fleming release
-
+### Hippocrates Release
 HLT can be used to pay for appointments. This is the first release since this does not require permission from the existing centralized ecosystem players. Also since this removes the current inefficiencies of the centralized ecosystem the patients can get an almost 50% discount on medical expenses. For e.g. a therapist appointment will cost 50 HLTs though in the centralized ecosystem it costs $150. A psychiatrist appointment will cost 90HLTs though in the centralized ecosystem it costs $150.
 
-### Festinger release
-
+### Curie Release
 HLT can be used by pharmacists to bid on prescriptions. Prescriptions are non-diffrentiated good. Aspirin is the same aspirin if I buy from Walgreen, CVS, Walmart or Costco. Then why does it cost different at different vendors and why does the supply chain take 40% of the value. By removing the inefficiencies of the current centralized ecosystem we can bring down the supply chain overhead to approx 2%.
 
-### Curie Release
-
+### Fleming release
 EMR vendors can connect to HCF and send and receive medical data. (NOTE:  https://en.wikipedia.org/wiki/Fast_Healthcare_Interoperability_Resources ). At this time the EMR vendors treat your health data that you own and have the legal right to it as their own proprietary resource. We have tried opening connecting to existing EMR vendors and they show no interest. Rather they find frivolous reasons to not connect with us. This is the 3rd release since by this time enough patients will want their data that they will start to see doctors in the health chain network. This will force the other doctors to ask their EMR vendors to create connections with the HCF. Since doctors and hospitals are the customers of the EMR vendors only a demand from them will make the current ecosystem of EMR vendors change their ways.
 
-### Hippocrates Release
-
+### Festinger release
 Researchers can buy validated anonymized data using HLT's. This is the 4th release since data can be validated only when EMR connections are in place. Since a Dr. at Stanford uses EPIC and it is in EPIC that the EKG resides. Stanford will create pressure on EPIC to create the connection to send this data to HCF.
 
 ===================== Draft ===========================
