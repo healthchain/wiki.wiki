@@ -37,6 +37,9 @@ This is only the beginning, and it begins now.
 ## 1. The core problem - causes
 
 ### Custody
+
+Hospitals charge patients a small fee to access their records. The retrieval process takes time, and requires paperwork from both patients and administrators. These barriers make patients feel helpless. If patients are finally granted access to their data, they are usually only given access to limited data. EPIC is the most commonly used electronic medical record (EMR) software in the US, used by 54% of the population and many university hospitals. EPIC promises interconnectivity, but in the experience of Healthchain founders, it fails to deliver for either patients or doctors.
+
 Health data is of primary concern to patients, and patients do not have custody of their own health data. They cannot easily share their data with new medical service providers or seek a second opinion from a doctor from a different hospital. This introduces new costs to all parties, as it requires patients to pay for new tests, doctors to perform them, administrators to record them, and insurance companies to cover all of the preceding.
 
 ### Fragmentation
