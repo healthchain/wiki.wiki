@@ -163,6 +163,10 @@ Note: For a centralized example, see ELGA in Austria [<sup>[2]</sup>](https://ww
 
 Patients have access to a wealth of health apps, but not the data that would make them valuable. Only the most motivated patients retrieve their health data from centralized databases and make use of it in an app. A blood-sugar tracker or a weight-loss app is far more useful when patients can access their data from a secure healthcare record and feed it directly into the app. Patients become empowered and responsible for their own healthcare. 
 
+### Enable global access
+
+If patients becomes ill while traveling, they can instantly access their records and share them with a doctor abroad.
+
 ## 4. Tokenization
 
 By issuing health tokens as the unit of accounting for internal transactions, Healthchain participants can "defibrillate" the healthcare industry out of inertia by creating new, efficient marketplaces where none had existed before. This allows Healthchain to offer current market participants opportunities to profit and to transform incentive structures industry-wide.
@@ -430,6 +434,16 @@ One of the primary goals of the Healthchain Foundation is to rearrange the incen
 - Giving PBMs health tokens to purchase mining rigs to maintain the Healthchain network
 
 The Healthchain network is invited to participate in finding the most satisfying solution, perhaps even in discussion with PBM industry representatives, through the Healthchain Foundation and its proposal system.
+
+## Regulatory questions
+
+### Data Security 
+
+Healthchain never sees patient data, as it is stored on the InterPlanetary File System (IPFS), a protocol designed to create a permanent and decentralized method of storing and sharing files. These files can only accessed by the patient’s secure private key. 
+
+### HIPAA
+
+The The Health Insurance Portability and Accountability Act (HIPAA) legislation is on our side. (Dr. S - elaborate?)
 
 ## 9. Team
 
