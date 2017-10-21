@@ -137,6 +137,8 @@ With Healthchain, patients can seek a second opinion by adding the public key of
 
 ### Improve treatment accuracy
 
+Clinicians can access more structured and correlated data instead of just reams of PDF files and paper-based notes. This helps to inform better decision-making and improve patient care.
+
 By keeping all patient data in the same place, doctors have access to graphs and long-term patterns in health data, such as allergies and medications, that will improve their ability to treat patients appropriately. 
 
 ### Enable better lab integration
@@ -156,6 +158,10 @@ Patients become able to participate in a community of others with similar health
 Records that prevent fraud, like revocation lists for patient prescriptions, can be secured using blockchain technology.
 
 Note: For a centralized example, see ELGA in Austria [<sup>[2]</sup>](https://www.bmgf.gv.at/cms/home/attachments/1/7/2/CH1538/CMS1458292318057/1511_elga_the_electronic_health_record_in_austria.pdf).
+
+### Enable insightful app ecosystem
+
+Patients have access to a wealth of health apps, but not the data that would make them valuable. Only the most motivated patients retrieve their health data from centralized databases and make use of it in an app. A blood-sugar tracker or a weight-loss app is far more useful when patients can access their data from a secure healthcare record and feed it directly into the app. Patients become empowered and responsible for their own healthcare. 
 
 ## 4. Tokenization
 
