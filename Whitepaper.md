@@ -14,26 +14,6 @@ This is only the beginning, and it begins now.
 
 ### Table of Contents
 
- * [1. The Problem](#1-the-problem)
- * [2. Why the problem exists](#2-why-the-problem-exists)
- * [3. How will decentralization help?](#3-how-will-decentralization-help)
- * [4. How will tokenization help?](#4-how-will-tokenization-help)
- * [5. The HealthChain network](#5-the-healthchain-network)
- * [6. The value of health tokens](#6-the-value-of-health-tokens)
- * [7. The Nonprofit HealthChain Foundation](#7-the-nonprofit-healthchain-foundation)
- * [8. How many tokens will be issued?](#8-how-many-tokens-will-be-issued)
- * [9. The Team](#9-the-team)
- * [10. Why HealthChain is the best blockchain solution for healthcare](#10-why-healthchain-is-the-best-blockchain-solution-for-healthcare)
- * [11. What are the release phases?](#11-what-are-the-release-phases)
- * [12. What success looks like](#12-what-success-looks-like)
- * [13. Will the token sale be open to US investors?](#13-will-the-token-sale-be-open-to-us-investors)
- * [14. What technology will you use?](#14-what-technology-will-you-use)
- * [15. What are the social presences?](#15-what-are-the-social-presences)
- * [16. Do you have screenshots of the actual product?](#16-do-you-have-screenshots-of-the-actual-product)
- * [17. What will be the model of initial token sale?](#17-what-will-be-the-model-of-initial-token-sale)
- * [18. How will the health tokens be used?](#18-how-will-the-health-tokens-be-used)
- * [19. Notes, References and Further Reading](#19-notes-references-and-further-reading)
-
 ## 1. The core problem - causes
 
 ### Custody
@@ -45,7 +25,7 @@ Health data is of primary concern to patients, and patients do not have custody 
 ### Fragmentation
 No single point of contact exists for all of a patient’s health data. 
 
-It may seem commonplace now, but this remains somewhat astounding: Within an industry dedicated to improving patient health, the refusal to share information in pursuit of that purpose runs to the core business model of most medical service providers and insurance companies. Rather than working together to fulfill and minimize the necessity of healthcare, market participants compete to obstruct one another's competence by controlling information.
+Within an industry dedicated to improving patient health, the refusal to share information in pursuit of that purpose runs to the core business model of most medical service providers and insurance companies. Rather than working together to fulfill and minimize the necessity of healthcare, market participants compete to obstruct one another's competence by controlling information.
 
 ### Incentives
 
@@ -200,6 +180,8 @@ Tokens not sold are held by the Healthchain Foundation, which allows token holde
 
 **Uses**
 
+* Schedule doctor appointments
+* Find the perfect doctor with our matching software powered by machine learning
 * Upload, access, and share all health data for free
 * Control permissions for their health data
 * Share data easily with any medical service provider
@@ -211,11 +193,14 @@ Tokens not sold are held by the Healthchain Foundation, which allows token holde
 
 **Benefits**
 
+* Save 20-40% on doctor appointments
+* Visit the doctor from anywhere with an internet connection
 * Avoid repeated diagnostic tests
 * Reduce medication costs
 * Earn passive income
 * Earn active income
 * Avoid data mining and advertising based on health data
+* Improve diagnoses and treatment outcomes
 
 ### Medical service providers
 
@@ -285,7 +270,7 @@ Tokens not sold are held by the Healthchain Foundation, which allows token holde
 
 ### Costs to users
 
-A large network entices market participants to adopt healthchain as industry protocol. Therefore, end users are enabled join the network as easily as possible. 
+A large network incentivizes market participants to adopt healthchain as industry protocol. Therefore, end users are enabled join the network as easily as possible. 
 
 Only entities that immediately and directly profit from access to the network pay a fee. For example, if five pharmacies place bids to fill one prescription, only the winning pharmacy pays a fee. This arrangement encourages more pharmacies to bid on patient prescriptions and begin to profit from Healthchain right away.
 
@@ -301,7 +286,7 @@ Advertisements are not allowed on the network. We believe health decisions shoul
 
 2. [https://www.rand.org/randeurope/research/projects/value-of-health-data.html](https://www.rand.org/randeurope/research/projects/value-of-health-data.html)
 
-## Healthchain Software
+## Healthchain Tech and Software
 
 IPFS
 
