@@ -379,24 +379,10 @@ Token holders **do NOT:**
 
 ### Token issuance
 
-* Number of tokens created: 1.2 billion
-* Number of tokens for sale: 120 million
-* 1.1 billion remaining tokens will be held by the Healthchain Foundation
-
 ### Token sale model
-
-A proposal was made to the foundation to sell 120 million tokens. Price per token  = CEILING(HLT sold in M/8)*0.25. This proposal passed.
-
-![image alt text](
-https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=1272308993&format=image)
-
-![image alt text](https://docs.google.com/spreadsheets/d/e/2PACX-1vRLoa36nA-sevBYUXG1L9FrOm6zx2qRiSpFg1Fymdu_c_cyx30fRq8SDnf5s7M-POpF-k5IRBIOriMI/pubchart?oid=591540247&format=image)
 
 ### Token allocation
 
-* 80% of tokens are given to the Healthchain Foundation.
-
-* 20% of tokens are given to Healthchain founders for incubating the idea of Healthchain and getting a perpetual license to their technology of health modeling language, EMR, patient portal, HL7 engine and pharmacy network integration. 6 year linear vesting schedule. For research, engineering, license to SC EMR. **[This needs to be re-worded]**
 
 ## 7. The Healthchain Foundation
 
