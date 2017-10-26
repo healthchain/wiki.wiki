@@ -39,15 +39,13 @@ Healthchain anticipates incentive structures and provides a platform to create n
 
 ### Effects of core problems
 
-#### * Duplication - Every medical service provider and insurance company maintains its own database. Much of this data is duplicated, giving rise to the claim-filing industry.
+* **Duplication** - Every medical service provider and insurance company maintains its own database. Much of this data is duplicated, giving rise to the claim-filing industry.
 
-#### * Centralization - To reduce the costs and difficulty of maintaining centralized databases, both providers and patients are incentivized toward centralization. Doctors may prefer to run their own practice, but without experience maintaining complex databases, they are left with little choice but to join a large hospital. Patients may want to see a new doctor at Hospital B, but since his records are already held at Hopsital A, he decides to find a new doctor at Hospital A instead. These supply- and demand-side centralization forces result in the unnatural growth of medical organizations, making healthcare more corporate and less personal.
+* **Centralization** - To reduce the costs and difficulty of maintaining centralized databases, both providers and patients are incentivized toward centralization. Doctors may prefer to run their own practice, but without experience maintaining complex databases, they are left with little choice but to join a large hospital. Patients may want to see a new doctor at Hospital B, but since his records are already held at Hopsital A, he decides to find a new doctor at Hospital A instead. These supply- and demand-side centralization forces result in the unnatural growth of medical organizations, making healthcare more corporate and less personal.
 
-#### * Isolation - Health care data is isolated by the boundaries of the organization in which it is stored. Thus, researchers only have access to partial data for each patient.
+* **Isolation** - Health care data is isolated by the boundaries of the organization in which it is stored. Thus, researchers only have access to partial data for each patient.
 
-### Increased administrative costs
-
-These core problems result in soaring administrative costs, as a percentage of total healthcare costs:
+* **Increased administrative costs** - These core problems result in soaring administrative costs, as a percentage of total healthcare costs:
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_2.png)
 
