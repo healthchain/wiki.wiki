@@ -14,7 +14,7 @@ This is only the beginning, and it begins now.
 
 ### Table of Contents
 
-## 1. The core problem - causes
+## Core Problems
 
 ### Custody
 
@@ -37,30 +37,23 @@ For example, most medical service providers (MSPs) are paid to provide health se
 
 Healthchain anticipates incentive structures and provides a platform to create new ones that align with the true goals of healthcare. This reduces overhead costs for various market participants, making plain the business case for adoption. Where incentive structures may currently reward delays, repetitions, and other outcomes that don't best benefit the patient, Healthchain satisfies the need to rearrange and circumvent them. 
 
-## 2. The core problem - effects
+### Effects of core problems
 
-### Duplication 
-Every medical service provider and insurance company maintains its own database. Much of this data is duplicated, giving rise to the claim-filing industry.
+#### * Duplication - Every medical service provider and insurance company maintains its own database. Much of this data is duplicated, giving rise to the claim-filing industry.
 
-### Centralization
-Maintaining databases is difficult. To reduce costs, both supply- and demand-side market participants are incentivized toward centralization:
-* **Medical service providers** (supply side) - A new medical school graduate wants to run her own practice, but she has no experience maintaining complex health databases, so she joins a large hospital.
-* **Patients** (demand side) - Bob already sees a doctor at Stanford Hospital for his knee, but he wants to see a new doctor for his back. For no reason other than that Stanford’s central EPIC healthcare database already holds Bob's data, he  decides to find a new doctor at Stanford.
+#### * Centralization - To reduce the costs and difficulty of maintaining centralized databases, both providers and patients are incentivized toward centralization. Doctors may prefer to run their own practice, but without experience maintaining complex databases, they are left with little choice but to join a large hospital. Patients may want to see a new doctor at Hospital B, but since his records are already held at Hopsital A, he decides to find a new doctor at Hospital A instead. These supply- and demand-side centralization forces result in the unnatural growth of medical organizations, making healthcare more corporate and less personal.
 
-These supply-side and demand-side centralization forces result in the unnatural growth of medical organizations, making healthcare more corporate and less personal.
-
-### Isolation
-Health care data is isolated by the boundaries of the organization in which it is stored. Thus, researchers only have access to partial data for each patient.
+#### * Isolation - Health care data is isolated by the boundaries of the organization in which it is stored. Thus, researchers only have access to partial data for each patient.
 
 ### Increased administrative costs
 
-Administrative costs are skyrocketing as a percentage of total healthcare costs.
+These core problems result in soaring administrative costs, as a percentage of total healthcare costs:
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_2.png)
 
-These problems developed because we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper[<sup>[a]</sup](https://bitcoin.org/bitcoin.pdf) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
+When the foundations for today's systems were laid, we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper[<sup>[a]</sup](https://bitcoin.org/bitcoin.pdf) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
 
-Now that we have the technology we need, we face a different problem: **The gatekeepers of today’s data have no incentive to innovate.** For example, pharmacy benefit managers (PBMs) profit from the fragmentation of data by coordinating between insurance companies, pharmacies, and drug manufacturers:
+Now that we have the technology we need, we must address the incentive structures underlying the current healthcare industry. For example, pharmacy benefit managers (PBMs) profit from fragmentation of data by coordinating between insurance companies, pharmacies, and drug manufacturers:
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_3.png)
 
