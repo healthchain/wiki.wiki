@@ -1,4 +1,4 @@
-### <img src="https://www.healthchain.global/foundation/icon.png" width="20"> A next-generation healthcare network
+### <img src="https://www.healthchain.global/foundation/icon.png" width="20"> Streamlining healthcare's information ecosystem
 
 A significant portion of healthcare costs are unnecessary. They are caused by wasteful management of patient health data, and perpetuated by industries that capitalize on this wastefulness. The United States' 10-to-1 ratio of administrators to doctors tells the whole story. [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
