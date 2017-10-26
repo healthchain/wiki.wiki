@@ -584,33 +584,15 @@ Each person should consult his/her own legal advisor.
 
 ### Blockchain
 
-#### Option 1: Etherium
-
--ves:
-
-1. Each transaction would cost gas.
-
-#### Option 2: Fork of steem
-
--ves:
-
-1. Significantly more development effort.
+#### Ethereum
 
 ### Identity
 
-#### Option 1: uPort. 
-
--ves:
-
-My mom will find uport hard to use. 
-
-#### Option 2: steemit
-
-Easier to use compared to uPort
-
 ### Data Storage
 
-IPFS file system with API’s to read and write medical data. Use IPNS to get to the latest data.
+#### IPFS 
+
+File system with API’s to read and write medical data. Use IPNS to get to the latest data.
 
 ### Encryption
 
@@ -639,16 +621,6 @@ React/angualrjs
 [https://twitter.com/ourhealthchain](https://twitter.com/ourhealthchain) 
 
 [https://www.healthchain.global/forums/](https://www.healthchain.global/forums/) 
-
-
-## 16. Do you have screenshots of the actual product?
-
-![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_3.jpg)
-
-![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_4.jpg)
-
-![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/software/image_5.jpg)
-
 
 
 ## 18. How will the health tokens be used?
