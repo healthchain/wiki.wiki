@@ -49,12 +49,7 @@ Healthchain anticipates incentive structures and provides a platform to create n
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_3.png)
 
-While PBMs may seem well-positioned to bring savings to customers, their lack of transparency often results in profiteering at cost to the consumer. According to a report by the National Community Pharmacists Organization[<sup>b</sup>](http://www.pbmwatch.com/uploads/8/2/7/8/8278205/ncpa_pbm_practices_that_drive_up_costs.pptx), PBMs often increase consumer health costs in the following ways: 
-
-* Classifying certain generic drugs as brand drugs and charging brand prices
-* Promoting drugs based on the rebate the PBM obtains, not on the consumer's best interest. Sometimes PBMs will even switch patients' prescriptions without the knowledge of the patient, just so that the PBM can receive the rebate!
-* Utilizing spread pricing[<sup>c</sup>](http://www.ncpanet.org/index.php/spread-pricing) by charging health plans more than they reimburse pharmacies, and pocketing the difference.
-* Using abusive audit practices and penalizing pharmacies for minor, typographical errors on claims, forcing them to forego reimbursement due to small errors that posed no consequence to the claim
+While PBMs may seem well-positioned to bring savings to customers, their lack of transparency often results in profiteering at cost to the consumer.
 
 * **Increased administrative costs** - These core problems result in soaring administrative costs, as a percentage of total healthcare costs:
 
