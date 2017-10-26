@@ -73,7 +73,32 @@ While PBMs may seem well-positioned to bring savings to customers, their lack of
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_4.png)
 
-## 3. Benefits of decentralization
+## Our goal: Streamline healthcare's information ecosystem
+
+### Strategy
+
+#### Phase 1: Offer Savings to patients, new patients to doctors
+
+To accomplish these and encourage network growth, we are using cost savings on doctor appointments to incentivize patients to join our network.
+
+By circumventing the inefficiencies of centralized healthcare, we enable patient savings. This creates patient signups, and a marketplace of patients searching for doctors. This incentivizes doctors to sign up and attract new patients.
+
+Adding to these savings is our machine learning matching software to help patients find the best doctor for them. Having the right doctor, especially in a mental health setting, can have a tenfold impact on the treatment outcome.
+
+Therefore, the first phase of Healthchain is offering patients savings of up to 40% on doctor appointments, while offering doctors visibility in the patient pool this creates.
+
+Our ultimate goal is to streamline the healthcare data ecosystem, and an intermediate goal as a means to achieve this is offering patients savings on doctor appointments and offering doctors access to new patients.
+
+#### Phase 2: Offer increased profit margins to pharmacies, reduced medication costs to patients
+
+#### Phase 3: Out-compete and demand integration with other EMR's
+
+#### Phase 4: Create international data market for researchers, passive income for patients
+
+In each of the four phases, we offer a win-win solution to participants on either side of the market (supply and demand). Our strength comes not only from a competitive product, but also from an acknowledgment of the importance of incentive structures in establishing new markets around our offering. We disrupt, but also accommodate.
+
+
+## 3. Decentralization
 
 A core question we face is, "Why do we need decentralization?" Decentralized systems run slower and cost more to develop and maintain than centralized systems.  
 
