@@ -27,7 +27,7 @@ No single point of contact exists for all of a patient’s health data.
 
 Within an industry dedicated to improving patient health, the refusal to share information in pursuit of that purpose runs to the core business model of most medical service providers and insurance companies. Rather than working together to fulfill and minimize the necessity of healthcare, market participants compete to obstruct one another's competence by controlling information.
 
-### Incentives
+### Counterproductive Incentives
 
 "The fundamental driver of most behavior in healthcare is the reimbursement scheme," writes Dave Chase, former head of Microsoft Health.
 
@@ -45,13 +45,7 @@ Healthchain anticipates incentive structures and provides a platform to create n
 
 * **Isolation** - Health care data is isolated by the boundaries of the organization in which it is stored. Thus, researchers only have access to partial data for each patient.
 
-* **Increased administrative costs** - These core problems result in soaring administrative costs, as a percentage of total healthcare costs:
-
-![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_2.png)
-
-When the foundations for today's systems were laid, we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper[<sup>[a]</sup](https://bitcoin.org/bitcoin.pdf) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
-
-Now that we have the technology we need, we must address the incentive structures underlying the current healthcare industry. For example, pharmacy benefit managers (PBMs) profit from fragmentation of data by coordinating between insurance companies, pharmacies, and drug manufacturers:
+* **Unnecessary middlemen** - For example, pharmacy benefit managers (PBMs) profit from fragmentation of data by coordinating between insurance companies, pharmacies, and drug manufacturers:
 
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_3.png)
 
@@ -62,11 +56,21 @@ While PBMs may seem well-positioned to bring savings to customers, their lack of
 * Utilizing spread pricing[<sup>c</sup>](http://www.ncpanet.org/index.php/spread-pricing) by charging health plans more than they reimburse pharmacies, and pocketing the difference.
 * Using abusive audit practices and penalizing pharmacies for minor, typographical errors on claims, forcing them to forego reimbursement due to small errors that posed no consequence to the claim
 
+* **Increased administrative costs** - These core problems result in soaring administrative costs, as a percentage of total healthcare costs:
+
+![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_2.png)
+
+
+
 ![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_4.png)
 
 ## Our goal: Streamline healthcare's information ecosystem
 
 ### Strategy
+
+When the foundations for today's systems were laid, we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper[<sup>[a]</sup](https://bitcoin.org/bitcoin.pdf) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
+
+Now that we have the technology we need, we must address the incentive structures underlying the current healthcare industry. 
 
 #### Phase 1: Offer Savings to patients, new patients to doctors
 
