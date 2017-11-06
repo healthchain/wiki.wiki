@@ -61,13 +61,11 @@ While PBMs may seem well-positioned to bring savings to customers, their lack of
 
 ## Our goal: Streamline healthcare's information ecosystem
 
-### Strategy
-
 When the foundations for today's systems were laid, we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper[<sup>[a]</sup>](https://bitcoin.org/bitcoin.pdf) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
 
 Now that we have the technology we need, we must address the incentive structures underlying the current healthcare industry. 
 
-#### Phase 1: Patients find the perfect doctor using AI matching software (already built); Doctors attract new patients
+### Phase 1: Patients find the perfect doctor using AI matching software (already built); Doctors attract new patients
 
 - To encourage network growth, Phase 1 helps **patients find the perfect doctor using our AI matching software**. When patients add their health data, our software uses it to match them with the best doctor or healthcare provider for their case. The right doctor, especially in a mental health setting, can have a tenfold impact on the treatment outcome.
 
@@ -79,11 +77,11 @@ Now that we have the technology we need, we must address the incentive structure
 
 - **Patients receive Health tokens** when they sign up, add health data, and book appointments.
 
-#### Phase 2: Offer increased profit margins to pharmacies, reduced medication costs to patients
+### Phase 2: Offer increased profit margins to pharmacies, reduced medication costs to patients
 
-#### Phase 3: Out-compete and demand integration with other EMR's
+### Phase 3: Out-compete and demand integration with other EMR's
 
-#### Phase 4: Create international data market for researchers, passive income for patients
+### Phase 4: Create international data market for researchers, passive income for patients
 
 In each of the four phases, we offer a win-win solution to participants on either side of the market (supply and demand). Our strength comes not only from a competitive product, but also from an acknowledgment of the importance of incentive structures in establishing new markets around our offering. We disrupt, but also accommodate.
 
