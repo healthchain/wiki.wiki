@@ -88,13 +88,13 @@ In each of the four phases, we offer a win-win solution to participants on eithe
 
 ## 3. Decentralization
 
-A core question we face is, "Why do we need decentralization?" Decentralized systems run slower and cost more to develop and maintain than centralized systems.  
+Why do we need decentralization? Decentralized systems run slower and cost more to develop and maintain than centralized systems.  
 
-Microsoft Health Vault, Google Health, and others have tried creating centralized health data custody systems. But patients are reluctant to trust centralized systems with their health data, and with good reason: Diseases can be used as reasons to deny jobs, or to raise insurance premiums. Centralized databases are also subject to data mining and usage in targeted advertising. Google, for example, has occasionally broken privacy laws by using health-related search data for targeting ads.[<sup>[3]</sup>](https://beta.theglobeandmail.com/technology/tech-news/google-broke-canadas-privacy-laws-with-targeted-ads-regulator-says/article16343346/?ref=http://www.theglobeandmail.com&) Invasive uses of health data have the potential to disrupt lives.
+Microsoft Health Vault, Google Health, and others have tried creating centralized health data custody systems -- and failed. Patients are reluctant to trust centralized systems with their health data. Employers can deny jobs due to health conditions, and insurance companies can raise premiums. Centralized databases can also be used for data mining and advertising, and can expose millions of records in a single security breach.
 
-Healthchain's public key encryption ensures that nobody can read patient data except for the patient and the people he/she designates. Not even Healthchain's software team could access patient data or use it for any purpose without patient consent.
+Healthchain's public-key encryption ensures nobody can read patient data, except for the patient and designated providers. Not even Healthchain's software team can access patient data, nor use it for any purpose, without patient consent.
 
-A decentralized health network also allows us to accomplish the following:
+Decentralized health records thus overcome some of the fatal flaws of centralized data custody systems. In addition, a decentralized health network also allows us to accomplish the following:
 
 ### Give health data custody to patients
 
@@ -162,7 +162,7 @@ If patients becomes ill while traveling, they can instantly access their records
 
 ## 4. Tokenization
 
-By issuing health tokens as the unit of accounting for internal transactions, Healthchain participants can "defibrillate" the healthcare industry out of inertia by creating new, efficient marketplaces where none had existed before. This allows Healthchain to offer current market participants opportunities to profit and to transform incentive structures industry-wide.
+By issuing health tokens as the unit of accounting for internal transactions, Healthchain participants can "defibrillate" the healthcare industry out of inertia by creating new, efficient marketplaces where none had existed before. This allows Healthchain to transform incentive structures industry-wide and offer current market participants new opportunities to profit.
 
 Tokenization enables the following:
 
@@ -193,8 +193,8 @@ Tokens not sold are held by the Healthchain Foundation, which allows token holde
 
 **Uses**
 
-* Schedule doctor appointments
-* Find the perfect doctor with our matching software powered by machine learning
+* Find the perfect doctor with AI-powered matching software
+* Schedule doctor appointments instantly
 * Upload, access, and share all health data for free
 * Control permissions for their health data
 * Share data easily with any medical service provider
@@ -206,8 +206,7 @@ Tokens not sold are held by the Healthchain Foundation, which allows token holde
 
 **Benefits**
 
-* Save 20-40% on doctor appointments
-* Visit the doctor from anywhere with an internet connection
+* Find the best doctor for them, instantly
 * Avoid repeated diagnostic tests
 * Reduce medication costs
 * Earn passive income
