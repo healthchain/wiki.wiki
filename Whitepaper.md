@@ -77,13 +77,27 @@ Now that we have the technology we need, we must address the incentive structure
 
 - **Patients receive Health tokens** when they sign up, add health data, and book appointments.
 
-### Phase 2: Offer increased profit margins to pharmacies, reduced medication costs to patients
+### Phase 2: Pharmacies bid to fill prescriptions, increasing profit margins while reducing cost to patients.
+ 
+- **Doctors upload prescriptions to Healthchain, and pharmacies search for prescriptions by zip code**. The medication and amount prescribed is shown, but the patient’s name and address are only revealed upon acceptance of a bid. We have already created the software for this.
 
-### Phase 3: Out-compete and demand integration with other EMR's
+- **Pharmacies access the network and place bids for free**, and pay a small fee (0.01 HLT) for each accepted bid. This drastically increases pharmacy profit margins.
 
-### Phase 4: Create international data market for researchers, passive income for patients
+- To prevent prescriptions from being filled multiple times, pharmacies add filled prescriptions to a **revocation list stored on the blockchain**.
 
-In each of the four phases, we offer a win-win solution to participants on either side of the market (supply and demand). Our strength comes not only from a competitive product, but also from an acknowledgment of the importance of incentive structures in establishing new markets around our offering. We disrupt, but also accommodate.
+
+### Phase 3: EMR integration with Healthchain allows doctors using other records systems to export and add health data to Healthchain.
+ 
+- At this stage, EMR software companies will face market pressure from patients and doctors and will integrate with Healthchain.
+
+- Data from other EMRs can be used to strengthen validation of patient and doctor identities.
+
+### Phase 4: Researchers pay patients for anonymous health data for use in clinical studies, creating a streamlined health data marketplace and a source of passive income for every patient.
+
+- **Researchers can specify a precise budget and patient criteria and find qualifying patients in hours or days**, instead of months.
+- **Healthchain becomes the primary infrastructure for the multibillion-dollar health data industry.**
+- **American prices for data create a significant source of income for families in developing economies**, increasing network effects internationally and creating a global research market, improving research.
+
 
 
 ## 3. Decentralization
