@@ -1,4 +1,4 @@
-### <img src="https://www.healthchain.global/foundation/icon.png" width="20"> A next-generation healthcare network
+### <img src="https://www.healthchain.global/foundation/icon.png" width="20"> A next-generation healthcare network [DRAFT]
 
 A significant portion of healthcare costs are unnecessary. They are caused by wasteful management of patient health data, and perpetuated by industries that capitalize on this wastefulness. The United States' 10-to-1 ratio of administrators to doctors tells the whole story. [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
@@ -294,7 +294,7 @@ Tokens not sold are held by the Healthchain Foundation, which allows token holde
 * Reduced payouts due to insurance fraud
 * Reduced payouts due to malpractice
 
-### Costs to users
+### Low cost to users
 
 A large network incentivizes market participants to adopt healthchain as industry protocol. Therefore, end users are enabled join the network as easily as possible. 
 
@@ -323,20 +323,6 @@ Ethereum smart contracts
 PKI - Public-key encryption (PKI) is an encryption method that has never been broken in the 20 years since its inception. Any information encrypted with a public key can only be de-encrypted with a private key. This means the only person who can de-encrypt the data is the patient. It would take a hacker so long to break this encryption that the sun would burn out before they succeeded.
 
 ### Medical records
-Healthchain's medical records are currently in pre-alpha development. New users are invited to upload, share, and view their health at http://healthchain.global.
-
-When users visit the Healthchain website, they are prompted to create a password. This password generates two keys: a private key and a public key.
-
-**Private key** 
-* Allows users to view and edit all of their data
-
-**Public key** 
-* Allows users to instantly share their data with new doctors
-* Allows pharmacies to bid on prescriptions, competing to offer users the lowest price
-* Allows researchers to offer users money for access to their anonymous data
-* etc.
-
-**Screenshots**
 
 ### EMR
 
@@ -372,7 +358,6 @@ Healthchain’s EMR has been enjoyed for years by the doctors at Savant Care. Ma
 
 ### Token functions
 
-* Principal payment unit, internal currency within the Healthchain ecosystem
 * Principal accounting unit for all internal transactions
 * Grants token holder permission to submit proposals to the Healthchain Foundation
 * Grants token holder permission to vote on proposals submitted to the Healthchain Foundation
@@ -519,8 +504,6 @@ In 2012, Vikas co-founded Savant Care with Dr. Savant and Dr. Parikh. In his dua
 * Linux, AWS, Mysql, Nginx (Advanced)
 
 ## Competition
-
-![image alt text](https://raw.githubusercontent.com/healthchain/wiki/master/images/whitepaper/image_5.png)
 
 ## Release phases
 
