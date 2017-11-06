@@ -27,7 +27,7 @@ No single point of contact exists for all of a patient’s health data.
 
 Within an industry dedicated to improving patient health, the refusal to share information in pursuit of that purpose runs to the core business model of most medical service providers and insurance companies. Rather than working together to fulfill and minimize the necessity of healthcare, market participants compete to obstruct one another's competence by controlling information.
 
-### Counterproductive Incentives
+### Poor Incentive Structures
 
 "The fundamental driver of most behavior in healthcare is the reimbursement scheme," writes Dave Chase, former head of Microsoft Health.
 
@@ -63,21 +63,21 @@ While PBMs may seem well-positioned to bring savings to customers, their lack of
 
 ### Strategy
 
-When the foundations for today's systems were laid, we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper[<sup>[a]</sup](https://bitcoin.org/bitcoin.pdf) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
+When the foundations for today's systems were laid, we did not have the technology to maintain an immutable database without a central organization. The innovations presented in the Bitcoin paper[<sup>[a]</sup>](https://bitcoin.org/bitcoin.pdf) and the subsequent success of the Bitcoin network prove that we can now run a decentralized, trustless database for value storage, communication, and computation. 
 
 Now that we have the technology we need, we must address the incentive structures underlying the current healthcare industry. 
 
-#### Phase 1: Offer Savings to patients, new patients to doctors
+#### Phase 1: Patients find the perfect doctor using AI matching software (already built); Doctors attract new patients
 
-To accomplish these and encourage network growth, we are using cost savings on doctor appointments to incentivize patients to join our network.
+- To encourage network growth, Phase 1 helps **patients find the perfect doctor using our AI matching software**. When patients add their health data, our software uses it to match them with the best doctor or healthcare provider for their case. The right doctor, especially in a mental health setting, can have a tenfold impact on the treatment outcome.
 
-By circumventing the inefficiencies of centralized healthcare, we enable patient savings. This creates patient signups, and a marketplace of patients searching for doctors. This incentivizes doctors to sign up and attract new patients.
+- **Patient health data is stored on IPFS and secured with public-key encryption**, allowing patients to share health data easily with any new doctor and avoid repeating diagnostic tests. Public-key encryption ensures patient data cannot be read or accessed by anyone, including Healthchain. A hash of the data is stored on the blockchain. We have already created the software for this.
 
-Adding to these savings is our machine learning matching software to help patients find the best doctor for them. Having the right doctor, especially in a mental health setting, can have a tenfold impact on the treatment outcome.
+- **Doctors attract new patients**, and have access to their complete, structured health data
 
-Therefore, the first phase of Healthchain is offering patients savings of up to 40% on doctor appointments, while offering doctors visibility in the patient pool this creates.
+- **Doctors gain free access to Healthchain’s AI-powered electronic medical record (EMR)** software (optional), developed over 3 years with input from 15 doctors. Patient data added to the EMR is automatically uploaded to Healthchain. We have already created the software for this.
 
-Our ultimate goal is to streamline the healthcare data ecosystem, and an intermediate goal as a means to achieve this is offering patients savings on doctor appointments and offering doctors access to new patients.
+- **Patients receive Health tokens** when they sign up, add health data, and book appointments.
 
 #### Phase 2: Offer increased profit margins to pharmacies, reduced medication costs to patients
 
