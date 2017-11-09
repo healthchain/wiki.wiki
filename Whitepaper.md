@@ -645,11 +645,3 @@ Pharmacy bonus pool of 100 million tokens:
 
 Every time the bonus pool halves the reward halves.
 Every referral from an HC user who joins the network the HC user get 25% of the tokens earned by his referral.
-
-## 19. Notes, References and Further Reading
-
-### Notes
-
-### References
-
-### Further reading
