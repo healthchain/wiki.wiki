@@ -503,143 +503,33 @@ In 2012, Vikas co-founded Savant Care with Dr. Savant and Dr. Parikh. In his dua
 
 ## Competition
 
-## Release phases
+Healthchain has a business model that benefits patients, doctors, pharmacies, researchers, and eventually also insurance companies and other market participants. Software for most of this is already developed, and the only thing missing is users. 
 
-### Hippocrates Release
-HLT can be used to pay for appointments. This is the first release since this does not require permission from the existing centralized ecosystem players. 
+No competitor we've reviewed has a similarly inclusive roadmap -- let alone one for which it is already so well-prepared. Some competitors have working products, but their approach is isolated from the rest of the healthcare ecosystem and will fail when they are unable to make a strong business case for adoption by other market participants. For example, with only 1000 prescriptions on Healthchain in a given zipcode, pharmacies will see their profit margins increase substantially. This could happen in 2018 with Healthchain, or 2020 -- maybe -- with a competitor like MediBloc (http://medibloc.org/en).
 
-There will be a factor of 10 improvement since we will use machine learning to match the patient with the correct provider. Starting therapy with a therapist is 10 times better when its the correct match. HCF will use over 100 factors to predict the correct match. Starting from the very basic of does the availabilities match, to the more detailed and nuanced issues of does the treatment work best when done by therapist of same gender or not. Or does it work best when done with the therapist comes from the same cultural background. The skill match of the therapist with the complexity of the patient and so on. Deep learning gives us the opportunity to feed all these features to the algorithm and the algorithm will decide the features with the most predictive value.
+Below is a detailed summary of our competitive advantage with respect to a few others:
 
-Also since this removes the current inefficiencies of the centralized ecosystem the patients can get an almost 50% discount on medical expenses. For e.g. a therapist appointment will cost 50 HLTs though in the centralized ecosystem it costs $150. A psychiatrist appointment will cost 90HLTs though in the centralized ecosystem it costs $150. 
+### Medicalchain
 
-### Curie Release
-HLT can be used by pharmacists to bid on prescriptions. Prescriptions are non-diffrentiated good. Aspirin is the same aspirin if I buy from Walgreen, CVS, Walmart or Costco. Then why does it cost different at different vendors and why does the supply chain take 40% of the value. By removing the inefficiencies of the current centralized ecosystem we can bring down the supply chain overhead to approx 2%.
+1) Medicalchain does not offer many of the market efficiencies that Healthchain does (pharmacy bidding, etc.).
 
-### Fleming release
-EMR vendors can connect to HCF and send and receive medical data. (NOTE:  https://en.wikipedia.org/wiki/Fast_Healthcare_Interoperability_Resources ). At this time the EMR vendors treat your health data that you own and have the legal right to it as their own proprietary resource. We have tried opening connecting to existing EMR vendors and they show no interest. Rather they find frivolous reasons to not connect with us. This is the 3rd release since by this time enough patients will want their data that they will start to see doctors in the health chain network. This will force the other doctors to ask their EMR vendors to create connections with the HCF. Since doctors and hospitals are the customers of the EMR vendors only a demand from them will make the current ecosystem of EMR vendors change their ways.
+2) Medicalchain says it will offer tokens to doctors to encourage participation. This solution drastically underestimates the reluctance of doctors to change their routines and learn new software. Healthchain knows from experience that even free access to a world-class EMR, which otherwise costs doctors hundreds of dollars per month, is rarely enough to convince doctors to switch to new software. Medicalchain only offers doctors tokens, which assumes a deep and unrealistic doctor trust in a brand new cryptocurrency. By contrast, Healthchain offers doctors the opportunity to attract new patients for free (a service for which ZocDoc charges $300/month) without asking doctors to change their routine at all.
 
-### Festinger release
-Researchers can buy validated anonymized data using HLT's. This is the 4th release since data can be validated only when EMR connections are in place. Since a Dr. at Stanford uses EPIC and it is in EPIC that the EKG resides. Stanford will create pressure on EPIC to create the connection to send this data to HCF.
+3) Medicalchain does not account for how to compete with existing EMR software companies and industry incentive structures. As has been seen in many industries, merely having a superior system far from guarantees its displacement of the current one.
 
-===================== Draft ===========================
-### Patient custody of healthcare data.
+4) Medicalchain is far behind Healthchain on software development. Many of the functions Medicalchain will offer in 2018 are already possible using Healthchain software, including many that Medicalchain has no plans to offer (e.g., pharmacy bidding system, EMR for doctors, decentralized token foundation, etc.)
 
-Five benefits:
 
-1. Now you can take this data when you go to a new health care provider. Or you can enter the provider's health care details and we will send the data to them.
+### MediBloc
 
-2. Easy availability of data will enable easily getting 2nd opinion.
+1) MediBloc does not have a personal medical record or an electronic medical record on blockchain. MediBloc aims to create a platform that will allow app development on the blockchain. Their roadmap indicates that the platform will be released to developers in December 2018.
 
-3. Not be forced to stick to one institution and can easily switch healthcare providers. Or go to a different specialist. Not be stuck to a medical institution because your medical record is there.
+Healthchain currently offers the very sort of apps MediBloc hopes to enable starting one year from now. Personal medical records (PMR) to store patient data and electronic medical records (EMR) to help doctors organize patient files are the primary software tools of the healthcare industry, and Healthchain has already developed and deployed these on blockchain. Healthchain's EMR was developed over 3 years with input from 15 doctors. Healthchain is therefore 1-4 years ahead of MediBloc in terms of software development.
 
-4. You can make Insurance companies bid on insuring you. Now they can look at your data and give you insurance quotes.
+2) MediBloc does not aim to create the market efficiencies that we do. For example, Healthchain allowing pharmacies to bid on patient prescriptions will lower medical costs for patients and increase profit margins for pharmacies. These benefits not only provide greater value for both patients and pharmacies, but present a clear business case for pharmacy adoption. Insurance companies, which benefit from lower prescription payouts, are also incentivized to support Healthchain adoption.
 
-### Lifestyle disease behavior modification
 
-Connect blockchain to health monitoring devices and give health tokens for positive behavior.
+### Doc.ai
 
-### Use blockchain to improve the lab integration
+Doc.ai is a likely partner. Doc.ai focuses on drawing insights from data, rather than creating market efficiencies based on patient-owned data. We are currently in talks with the founders of Doc.ai, Walter and Sam DeBrouwer, to see how we might work together to offer patients greater value for their data.
 
-### Use blockchain to improve the pharmacy integration 
-
-### Use blockchain to enable medical charitable giving.
-
-### Remove the claim filing industry 
-
-Since now the traditional insurance companies can see claims through this central database. Coding will still remain.
-
-### Deploy a distributed EHR using Savant Care tech
-
-Delivered over the ipfs network to interact with this data. Private practices will not need to buy EHR softwares any more.
-
-### How will you overcome the UX of PKI?
-
-Users will log into the system with a password. This will generate a private key on the fly. The key will be stored only on the client side and will not be sent to the server.  (NOTE:  http://wwwtyro.github.io/cryptico/ )
-
-================== End draft =======================
-
-
-## 13. Will the token sale be open to US investors?
-
-We have to answer 2 key questions:
-1. Is this a utility token
-2. Do we have protections in place for AML.
-
-Health token is like api keys to access the health chain network. The pharmacists need it to fill prescriptions and the researchers need it to buy data.
-
-Also, the software is working before the launch of the network.
-
-Before buying the tokens we ask for the identity of the person contributing.
-
-Each person should consult his/her own legal advisor. 
-
-## 14. What technology will you use?
-
-### Blockchain
-
-#### Ethereum
-
-### Identity
-
-### Data Storage
-
-#### IPFS 
-
-File system with API’s to read and write medical data. Use IPNS to get to the latest data.
-
-### Encryption
-
-Medical data before being put on the IPFS is encrypted using the public key of the patient. So that only the patient can decrypt it.
-
-https://raw.githubusercontent.com/ianopolous/Peergos/master/papers/wuala-cryptree.pdf 
-
-Use chain of trust to give access to a larger group of people.
-
-Patients can add the public key of a person they want to give access to their data.
-
-### Frontend
-
-React/angualrjs
-
-## 15. What are the social presences?
-
-[https://github.com/healthchain](https://github.com/healthchain) 
-
-[https://www.youtube.com](https://www.youtube.com/channel/UCEnq0iiM0V-YwjVdDjTzgDQ/playlists) 
-
-[https://t.me/health_chain](https://t.me/health_chain) 
-
-[https://www.reddit.com/r/healthchain/](https://www.reddit.com/r/healthchain/) 
-
-[https://twitter.com/ourhealthchain](https://twitter.com/ourhealthchain) 
-
-[https://www.healthchain.global/forums/](https://www.healthchain.global/forums/) 
-
-
-## 18. How will the health tokens be used?
-
-Medical service providers (Hospitals, private clinics, Labs) and patients can read/write data onto the health chain for free.
-
-Why?
-
-We want health chain protocol to become the industry protocol and for it to become industry protocol the largest number of health ecosystem participants need to be able to read and write data to this system.
-
-Pharmacies have to pay 1 healthbit to the health chain foundation to bid on each prescription.
-
-Health care researchers decide their own price for their research projects. 90% of the price goes to the patient and 10% goes to the health chain foundation.
-
-The healthchain foundation uses the healthbits earned from pharmacies health tokens earned from patients and health care researchers to fund software developers developing the health chain protocol, pay for storage on the file coin network etc .
-
-To bootstrap the network these are the bonus pools:
-
-The patient bonus pool of 100 million tokens:
-1. Every patient who joins the health chain network and books an valid appointment using the health chain network gets 10 health tokens.
-
-MSP bonus pool of 100 million tokens:
-1. Every time a clinician is onboarded they get 100 tokens 
-
-Pharmacy bonus pool of 100 million tokens:
-1. Every time a prescription is filled they get 1 token.
-
-Every time the bonus pool halves the reward halves.
-Every referral from an HC user who joins the network the HC user get 25% of the tokens earned by his referral.
