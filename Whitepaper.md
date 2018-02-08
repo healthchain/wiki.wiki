@@ -1,6 +1,6 @@
 ### <img src="https://www.healthchain.global/foundation/icon.png" width="20"> A next-generation healthcare network [DRAFT]
 
-A significant portion of healthcare costs are unnecessary. They are caused by wasteful management of patient health data, and perpetuated by industries that capitalize on this wastefulness. The United States' 10-to-1 ratio of administrators to doctors tells the whole story. [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
+A significant portion of healthcare costs are caused by wasteful management of patient health data, and perpetuated by industries that capitalize on this wastefulness. The United States' 10-to-1 ratio of administrators to doctors tells the whole story. [<sup>[1]</sup>](https://hbr.org/2013/09/the-downside-of-health-care-job-growth)
 
 Healthchain was born of two professionals from Stanford: a psychiatrist and a software engineer. We realized two important things:
 
@@ -11,8 +11,6 @@ Healthchain was born of two professionals from Stanford: a psychiatrist and a so
 Healthchain enables you to carry your health data on your cell phone. You can share this data with any new doctor, as easily as sending an email, and avoid repeating diagnostic tests -- even in a foreign country. Upload prescriptions to Healthchain, and let pharmacies bid to fill your prescriptions at the lowest price. Make passive income when researchers offer you money to share your health data anonymously.
 
 This is only the beginning, and it begins now.
-
-### Table of Contents
 
 ## Core Problems
 
